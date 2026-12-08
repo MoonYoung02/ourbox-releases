@@ -58,12 +58,12 @@
               Windows 설치형은 관리자 권한 없이 설치되고, "로그인 시 자동 실행"을 켜 두면 컴퓨터를 켤 때마다 트레이로 조용히 실행돼요.
               앱은 하나예요. 처음 실행할 때 <strong>이 PC를 상자 서버로 쓰기</strong>와 <strong>다른 PC·NAS의 상자에 연결</strong> 중에서 고르면 돼요.
             </p>
-            <!-- T-38: 첫 릴리스(T-U3) 전까지 다운로드 버튼을 잠가 둔다. 릴리스가 나오면 data-release-href를 href로 되돌리고 is-soon·aria-disabled·'출시 준비 중'을 지운다(site/README.md). -->
+            <!-- T-43: Windows는 첫 릴리스(0.2.0)로 열림. macOS는 맥북 실확인(T-U3) 전까지 잠가 둔다. 열 때는 data-release-href를 href로 바꾸고 is-soon·aria-disabled·'출시 준비 중'을 지운다(site/README.md). -->
             <div class="btn-row">
-              <a class="btn btn-primary btn-sm is-soon" aria-disabled="true" data-release-href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-setup-win64.exe">Windows 설치형 (.exe) · 출시 준비 중</a>
+              <a class="btn btn-primary btn-sm" href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-setup-win64.exe">Windows 설치형 (.exe) 받기</a>
               <a class="btn btn-soft btn-sm is-soon" aria-disabled="true" data-release-href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-macos-arm64.dmg">macOS Apple Silicon (.dmg) · 출시 준비 중</a>
             </div>
-            <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-2);">첫 정식 버전을 마무리하고 있어요. 준비되면 이 버튼에서 바로 받을 수 있어요.</p>
+            <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-2);">Windows 앱은 지금 받을 수 있어요. macOS 앱은 마무리 점검 중이에요. <a href="https://github.com/MoonYoung02/ourbox-releases/releases">모든 버전 보기</a></p>
             <p style="margin:12px 0 0;font-size:13px;color:var(--muted);">
               Windows 10/11 64비트 · macOS 12+ (Apple Silicon). Synology·Linux NAS용 Docker 이미지는 준비 중이에요. 첫 실행 시 Windows "PC 보호" 창이 뜨면 <strong>추가 정보 → 실행</strong>을, macOS Gatekeeper 경고가 뜨면 <strong>우클릭 → 열기</strong>를 눌러 주세요(코드 서명 전이라 나타나요).
             </p>
