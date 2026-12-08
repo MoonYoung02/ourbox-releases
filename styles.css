@@ -1377,3 +1377,67 @@ details.faq-item ul {
   cursor: default;
   pointer-events: none;
 }
+
+/* [T-38] 개인정보처리방침 본문 */
+.legal h2 {
+  font-size: 20px;
+  margin: 0 0 12px;
+}
+
+.legal p,
+.legal li {
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--ink-2);
+}
+
+.legal ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.legal .table-wrap {
+  margin: 4px 0 14px;
+}
+
+.legal td,
+.legal th {
+  font-size: 14px;
+  vertical-align: top;
+}
+
+@media (max-width: 640px) {
+  .legal thead {
+    display: none;
+  }
+
+  .legal table,
+  .legal tbody,
+  .legal tr,
+  .legal td {
+    display: block;
+    width: 100%;
+  }
+
+  .legal tr {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .legal tr:last-child {
+    border-bottom: none;
+  }
+
+  .legal td {
+    padding: 3px 0;
+    border: none;
+  }
+
+  .legal td::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--subtle);
+  }
+}
