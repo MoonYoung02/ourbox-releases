@@ -72,13 +72,37 @@
             </p>
             <!-- T-43: Windows는 첫 릴리스(0.2.0)로 열림. macOS는 맥북 실확인(T-U3) 전까지 잠가 둔다. 열 때는 data-release-href를 href로 바꾸고 is-soon·aria-disabled·'출시 준비 중'을 지운다(site/README.md). -->
             <div class="btn-row">
-              <a class="btn btn-primary btn-sm" href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-setup-win64.exe">Windows 설치형 (.exe) 받기</a>
+              <a class="btn btn-primary btn-sm" href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-setup-win64.exe" data-download-guide="dl-guide-win">Windows 설치형 (.exe) 받기</a>
               <a class="btn btn-soft btn-sm is-soon" aria-disabled="true" data-release-href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-macos-arm64.dmg">macOS Apple Silicon (.dmg) · 출시 준비 중</a>
             </div>
             <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-2);">Windows 앱은 지금 받을 수 있어요. macOS 앱은 마무리 점검 중이에요. <a href="https://github.com/MoonYoung02/ourbox-releases/releases">모든 버전 보기</a></p>
             <p style="margin:12px 0 0;font-size:13px;color:var(--muted);">
               Windows 10/11 64비트 · macOS 12+ (Apple Silicon). Synology·Linux NAS용 Docker 이미지는 준비 중이에요. 첫 실행 시 Windows "PC 보호" 창이 뜨면 <strong>추가 정보 → 실행</strong>을, macOS Gatekeeper 경고가 뜨면 <strong>우클릭 → 열기</strong>를 눌러 주세요(코드 서명 전이라 나타나요).
             </p>
+            <div class="dl-guide" id="dl-guide-win" hidden aria-live="polite">
+              <div class="dl-guide-head">
+                <span class="dl-guide-badge">다운로드가 시작됐어요</span>
+                <span class="dl-guide-file">ourbox-setup-win64.exe</span>
+                <button type="button" class="dl-guide-close" data-close-guide aria-label="설치 안내 닫기">&times;</button>
+              </div>
+              <div class="dl-guide-warn">
+                <strong>"Windows의 PC 보호" 창이 뜨면 정상이에요</strong> (코드 서명 전이라 나타나요)
+                <div class="dl-pills" aria-label="SmartScreen 통과 순서">
+                  <span class="dl-pill">추가 정보</span>
+                  <span class="dl-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="dl-pill">실행</span>
+                </div>
+              </div>
+              <ol class="dl-guide-steps">
+                <li>첫 실행에서 <strong>이 PC를 상자 서버로 쓰기</strong> 선택 (다른 노트북 수집용이면 <strong>다른 PC·NAS의 상자에 연결</strong>)</li>
+                <li>Google 계정으로 로그인해 내 상자 등록</li>
+                <li>기존 사진·영상 폴더를 복사 없이 연결하면 완료</li>
+              </ol>
+              <div class="dl-guide-foot">
+                <span>다운로드가 안 시작되나요? <a href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-setup-win64.exe">직접 다시 받기</a></span>
+                <a href="https://github.com/MoonYoung02/ourbox-releases/releases" target="_blank" rel="noopener noreferrer">SHA-256 · 모든 버전 확인</a>
+              </div>
+            </div>
           </div>
         </div>
       </section>

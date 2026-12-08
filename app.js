@@ -257,4 +257,44 @@
     });
     update();
   }
+
+  // 7. OS-aware hero CTA emphasis & post-download installation guide
+  const hostHeroBtn = document.querySelector('[data-hero-cta="host"]');
+  const guestHeroBtn = document.querySelector('[data-hero-cta="guest"]');
+  if (hostHeroBtn && guestHeroBtn && /Android/i.test(navigator.userAgent || "")) {
+    hostHeroBtn.classList.remove("btn-primary");
+    hostHeroBtn.classList.add("btn-soft");
+    guestHeroBtn.classList.remove("btn-soft");
+    guestHeroBtn.classList.add("btn-primary");
+    guestHeroBtn.textContent = "Android 앱 설치하기";
+  }
+
+  document.querySelectorAll("[data-download-guide]").forEach((btn) => {
+    let resetTimer = 0;
+    btn.addEventListener("click", () => {
+      const guideId = btn.getAttribute("data-download-guide");
+      const guide = guideId ? document.getElementById(guideId) : null;
+      if (!btn.dataset.origLabel) {
+        btn.dataset.origLabel = btn.textContent || "";
+      }
+      btn.textContent = "다운로드 시작됨 ✓";
+      window.clearTimeout(resetTimer);
+      resetTimer = window.setTimeout(() => {
+        if (btn.dataset.origLabel) {
+          btn.textContent = btn.dataset.origLabel;
+        }
+      }, 3200);
+      if (guide) {
+        guide.hidden = false;
+        guide.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+    });
+  });
+
+  document.querySelectorAll("[data-close-guide]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const guide = btn.closest(".dl-guide");
+      if (guide) guide.hidden = true;
+    });
+  });
 })();

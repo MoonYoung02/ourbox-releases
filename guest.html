@@ -102,7 +102,33 @@
             </p>
             <!-- T-44: 릴리스 키로 서명한 Android 0.2.0(arm64) 공개. 파일은 데스크톱과 같은 릴리스에 있어 latest 링크로 받는다(ADR-053). -->
             <div class="btn-row">
-              <a class="btn btn-primary btn-sm" href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-android-arm64.apk">Android 앱 받기 (.apk)</a>
+              <a class="btn btn-primary btn-sm" href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-android-arm64.apk" data-download-guide="dl-guide-android">Android 앱 받기 (.apk)</a>
+            </div>
+            <div class="dl-guide" id="dl-guide-android" hidden aria-live="polite">
+              <div class="dl-guide-head">
+                <span class="dl-guide-badge">다운로드가 시작됐어요</span>
+                <span class="dl-guide-file">ourbox-android-arm64.apk</span>
+                <button type="button" class="dl-guide-close" data-close-guide aria-label="설치 안내 닫기">&times;</button>
+              </div>
+              <div class="dl-guide-warn">
+                <strong>"출처를 알 수 없는 앱" 안내가 뜨면 정상이에요</strong> (Play 스토어 밖 설치 파일이라 나타나요)
+                <div class="dl-pills" aria-label="Android APK 설치 순서">
+                  <span class="dl-pill">설정</span>
+                  <span class="dl-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="dl-pill">이 출처 허용</span>
+                  <span class="dl-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="dl-pill">설치</span>
+                </div>
+              </div>
+              <ol class="dl-guide-steps">
+                <li>상단 알림창 또는 내 파일 앱에서 받은 <code>.apk</code> 파일 탭</li>
+                <li>설치 완료 후 아래 <strong>2단계</strong>에서 초대 링크로 입장 요청</li>
+                <li>앱을 열고 같은 Google 계정으로 로그인하면 바로 감상</li>
+              </ol>
+              <div class="dl-guide-foot">
+                <span>다운로드가 안 시작되나요? <a href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-android-arm64.apk">직접 다시 받기</a></span>
+                <a href="https://github.com/MoonYoung02/ourbox-releases/releases" target="_blank" rel="noopener noreferrer">SHA-256 · 모든 버전 확인</a>
+              </div>
             </div>
             <div class="notice">
               <strong>iPhone을 쓰시나요?</strong> iPhone 앱은 아직 준비 중이에요. 지금은 Android 폰에서만 볼 수 있어요.
