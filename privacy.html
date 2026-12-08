@@ -87,8 +87,8 @@
                   <tr><th>항목</th><th>이유</th><th>보관 기간</th></tr>
                 </thead>
                 <tbody>
-                  <tr><td data-label="항목">Google 계정 고유 ID, 이름</td><td data-label="이유">Google 로그인으로 ourbox 계정을 만들고, 상자 멤버 목록과 입장 요청에서 이름을 보여 주기 위해</td><td data-label="보관 기간">계정 삭제 시까지</td></tr>
-                  <tr><td data-label="항목">상자 정보(상자 이름, 주인장 계정)와 멤버십(역할, 참여일, 만료일)</td><td data-label="이유">누가 어떤 상자에 들어갈 수 있는지 확인하기 위해</td><td data-label="보관 기간">상자 삭제 또는 멤버 해제 시까지</td></tr>
+                  <tr><td data-label="항목">Google 계정 고유 ID, 이름, 가입 시각</td><td data-label="이유">Google 로그인으로 ourbox 계정을 만들고, 상자 멤버 목록과 입장 요청에서 이름을 보여 주기 위해</td><td data-label="보관 기간">계정 삭제 시까지</td></tr>
+                  <tr><td data-label="항목">상자 정보(상자 이름, 주인장 계정, 생성 시각)와 멤버십(역할, 참여일, 만료일)</td><td data-label="이유">누가 어떤 상자에 들어갈 수 있는지 확인하기 위해</td><td data-label="보관 기간">상자 삭제 또는 멤버 해제 시까지</td></tr>
                   <tr><td data-label="항목">초대 링크와 입장 요청 기록</td><td data-label="이유">주인장이 입장 요청을 승인·거절하기 위해. 초대 링크 자체는 해시값으로만 저장해요</td><td data-label="보관 기간">상자 삭제 또는 계정 삭제 시까지(링크는 7일 뒤 자동 만료)</td></tr>
                   <tr><td data-label="항목">기기 공개키, 기기 이름(예: 휴대폰 모델명), 처음·마지막 접속 시각</td><td data-label="이유">계정별 접속 기기 수를 세고, 기기를 확인해 직통 연결 티켓을 발급하기 위해</td><td data-label="보관 기간">60일 동안 쓰지 않으면 자동 해제</td></tr>
                   <tr><td data-label="항목">호스트 연결 정보(호스트 기기 공개키, 해시된 등록 비밀값)</td><td data-label="이유">주인장의 PC·NAS를 상자 서버로 확인하기 위해</td><td data-label="보관 기간">호스트 연결 해제 시까지</td></tr>
@@ -100,6 +100,9 @@
             <p>
               Google 로그인 과정에서 Google은 이메일 주소와 프로필 사진도 함께 전달할 수 있지만, <strong>ourbox는 이메일 주소와 프로필 사진을 저장하지 않아요.</strong>
               비밀번호도 받지 않아요. 로그인은 Google이 처리해요.
+            </p>
+            <p>
+              서비스 운영 상태를 살피기 위해 날짜별 전체 계정 수·상자 수·활성 기기 수 같은 <strong>익명 일별 총합 수치만</strong> 별도 집계 표에 남길 수 있어요.
             </p>
           </div>
 
