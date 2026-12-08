@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>방화벽·특수망 접속 안내 (Tailscale) — ourbox</title>
+    <meta
+      name="description"
+      content="사내 방화벽이나 특수 이동통신망에서 직통 연결이 막혀 DERP 중계가 필요할 때만 사용하는 무료 Tailscale 연결 안내입니다."
+    />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link
+      rel="stylesheet"
+      as="style"
+      crossorigin
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+    />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="./index.html">
+          <img src="./icon.svg" alt="ourbox" />
+          <span>ourbox</span>
+        </a>
+        <nav class="nav-links" aria-label="주요 메뉴">
+          <a href="./index.html">소개</a>
+          <a href="./security.html">보안</a>
+          <a href="./host.html">만들기</a>
+          <a href="./guest.html" class="nav-cta">초대받으셨나요?</a>
+        </nav>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">메뉴</button>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="./index.html">소개</a>
+        <a href="./security.html">보안</a>
+        <a href="./host.html">만들기</a>
+        <a href="./guest.html">초대받으셨나요?</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" style="padding-bottom:44px;">
+        <div class="container-narrow">
+          <div class="sub-label">방화벽 · 특수 통신망 (DERP 필요 시)</div>
+          <h1>직통 연결이 막히는 곳이라면<br />무료 Tailscale로 바로 연결해요</h1>
+          <p class="lead">
+            집이나 카페 와이파이에서는 별도 앱 없이 바로 연결돼요.
+            회사 방화벽이나 일부 5G/LTE 환경에서 중계(DERP)가 필요할 때만 아래 안내를 따라 해 주세요.
+          </p>
+        </div>
+      </section>
+
+      <section class="band band-tight">
+        <div class="container-narrow" data-tabs>
+          <div class="tab-bar" role="tablist">
+            <button type="button" class="tab-btn active" data-tab="ts-guest">초대받은 분 (2분)</button>
+            <button type="button" class="tab-btn" data-tab="ts-host">주인장 PC 설정</button>
+          </div>
+
+          <div class="tab-panel active" data-panel="ts-guest" id="guest-checklist" data-storage-key="ourbox_ts_v3">
+            <div class="progress-wrap">
+              <div class="progress-top">
+                <span id="guest-progress-label">0 / 3 완료</span>
+                <span style="font-size:12.5px;font-weight:500;color:var(--subtle);">처음 한 번만 설정하면 돼요</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" id="guest-progress-fill"></div>
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-header">
+                <span class="step-circle">1</span>
+                <h3>무료 Tailscale 앱을 설치하고 로그인해요</h3>
+              </div>
+              <p style="margin:0 0 16px;font-size:15px;color:var(--muted);">
+                내 기기에 맞는 앱을 설치한 뒤 Google이나 Apple 계정으로 로그인해 주세요.
+              </p>
+              <div class="btn-row">
+                <a href="https://apps.apple.com/app/tailscale/id1470499037" target="_blank" rel="noopener noreferrer" class="btn btn-soft btn-sm">iPhone / iPad</a>
+                <a href="https://play.google.com/store/apps/details?id=com.tailscale.ipn" target="_blank" rel="noopener noreferrer" class="btn btn-soft btn-sm">Android</a>
+                <a href="https://tailscale.com/download" target="_blank" rel="noopener noreferrer" class="btn btn-soft btn-sm">Windows / Mac</a>
+              </div>
+              <div class="notice">
+                내 휴대폰 사진이나 평소 인터넷 기록은 주인장에게 절대 공유되지 않으며, 유튜브·네이버 속도에도 영향을 주지 않아요.
+              </div>
+              <label class="check-btn">
+                <input type="checkbox" data-step="t1" />
+                1단계 끝났어요
+              </label>
+            </div>
+
+            <div class="step-card">
+              <div class="step-header">
+                <span class="step-circle">2</span>
+                <h3>공유 링크를 수락하고 스위치를 켜요</h3>
+              </div>
+              <p style="margin:0;font-size:15px;color:var(--muted);">
+                주인장이 보낸 <strong>Tailscale 공유 링크</strong>를 눌러 <strong>Accept(수락)</strong>를 누른 뒤, Tailscale 앱 상단 스위치를 켜 두세요.
+              </p>
+              <label class="check-btn">
+                <input type="checkbox" data-step="t2" />
+                2단계 끝났어요
+              </label>
+            </div>
+
+            <div class="step-card">
+              <div class="step-header">
+                <span class="step-circle">3</span>
+                <h3>ourbox로 돌아가서 바로 감상해요</h3>
+              </div>
+              <p style="margin:0;font-size:15px;color:var(--muted);">
+                이제 사내 방화벽이나 이동통신망에서도 주인장이 공유한 ourbox 주소가 끊김 없이 열려요.
+              </p>
+              <label class="check-btn">
+                <input type="checkbox" data-step="t3" />
+                3단계 끝났어요
+              </label>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-panel="ts-host">
+            <div class="surface-card" style="margin-bottom:16px;">
+              <h3>1. 비공개 HTTPS 프록시 켜기</h3>
+              <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
+                Tailscale 관리 콘솔 <code>DNS</code>에서 <strong>MagicDNS</strong>와 <strong>HTTPS Certificates</strong>를 켠 뒤 아래 명령을 한 번 실행하세요.
+              </p>
+              <div class="code-box">
+                <div class="code-top">
+                  <span>PowerShell (재부팅 후 자동 유지)</span>
+                  <button type="button" class="copy-btn" data-copy-target="cmd-ts-serve">복사</button>
+                </div>
+                <pre id="cmd-ts-serve">tailscale serve --bg http://127.0.0.1:8420</pre>
+              </div>
+            </div>
+
+            <div class="surface-card" style="margin-bottom:16px;">
+              <h3>2. 외부 공유 지인은 443 포트만 허용하기 (권장)</h3>
+              <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
+                <a href="https://login.tailscale.com/admin/acls" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:600;">Tailscale Access Controls</a>에 아래 규칙을 넣으면 지인이 내 PC의 다른 폴더나 공유 포트에 절대 접근할 수 없어요.
+              </p>
+              <div class="code-box">
+                <div class="code-top">
+                  <span>Access Controls JSON (IP는 내 PC Tailscale IP로 변경)</span>
+                  <button type="button" class="copy-btn" data-copy-target="cmd-ts-acl">복사</button>
+                </div>
+                <pre id="cmd-ts-acl">{
+  "grants": [
+    {
+      "src": ["autogroup:member"],
+      "dst": ["*"],
+      "ip": ["*"]
+    },
+    {
+      "src": ["autogroup:shared"],
+      "dst": ["100.x.y.z"],
+      "ip": ["443"]
+    }
+  ]
+}</pre>
+              </div>
+            </div>
+
+            <div class="surface-card">
+              <h3>3. 내 PC만 지인에게 공유하기</h3>
+              <ul class="plain-list">
+                <li><a href="https://login.tailscale.com/admin/machines" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:600;">Tailscale Machines</a>에서 이 PC 우측 <code>⋯</code> → <strong>Share...</strong>로 공유 링크 복사</li>
+                <li>ourbox <code>/admin</code>의 Tailscale 링크 칸에 붙여두면 <strong>안내문 복사</strong> 버튼에 자동으로 들어가요</li>
+                <li>차단할 때는 Tailscale 공유 해제 + <code>/admin</code> 계정 비활성화를 함께 누르세요</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="soft-card" style="margin-top:28px;">
+            <h3 style="font-size:17px;">왜 ourbox가 유료 중계(DERP) 서버를 직접 두지 않나요?</h3>
+            <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
+              영상 중계 서버를 직접 운영하면 개인 영상이 운영자 서버를 거치게 되고 대역폭 요금도 발생해요.
+              평소엔 내장 P2P로 무료 직통을 지키고, 방화벽 우회가 꼭 필요할 때만 검증된 무료 Tailscale을 안내해 프라이버시와 무료 원칙을 모두 지켜요.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div><strong style="color:var(--ink);">ourbox</strong> · 방화벽/DERP 접속 안내</div>
+        <div class="footer-links">
+          <a href="./index.html">소개</a>
+          <a href="./security.html">보안</a>
+          <a href="./host.html">만들기</a>
+          <a href="./guest.html">지인 안내</a>
+          <a href="./tailscale.html">방화벽/DERP 안내</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
