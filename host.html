@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>내 PC·맥·NAS에 만들기 — ourbox</title>
+    <title>내 PC·맥·NAS에 만들기 — Innerroll</title>
     <meta
       name="description"
       content="남는 Windows PC·노트북, Mac mini, 미니PC를 개인 NAS·홈 미디어 서버로 만들고, 기존 폴더를 복사 없이 연결해 가족과 지인을 초대하는 방법을 안내해 드려요."
@@ -17,15 +17,15 @@
     />
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
     <link rel="stylesheet" href="./styles.css" />
-    <link rel="canonical" href="https://moonyoung02.github.io/ourbox-releases/host.html" />
+    <link rel="canonical" href="https://innerroll.com/host.html" />
     <meta name="theme-color" content="#312e81" />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="ourbox" />
+    <meta property="og:site_name" content="Innerroll" />
     <meta property="og:locale" content="ko_KR" />
-    <meta property="og:title" content="내 PC·맥·NAS에 만들기 — ourbox" />
+    <meta property="og:title" content="내 PC·맥·NAS에 만들기 — Innerroll" />
     <meta property="og:description" content="남는 Windows PC·노트북, Mac mini, 미니PC를 개인 NAS·홈 미디어 서버로 만들고, 기존 폴더를 복사 없이 연결해 가족과 지인을 초대하는 방법을 안내해 드려요." />
-    <meta property="og:url" content="https://moonyoung02.github.io/ourbox-releases/host.html" />
-    <meta property="og:image" content="https://moonyoung02.github.io/ourbox-releases/og-image.png" />
+    <meta property="og:url" content="https://innerroll.com/host.html" />
+    <meta property="og:image" content="https://innerroll.com/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -34,8 +34,8 @@
     <header class="site-header">
       <div class="container nav-inner">
         <a class="brand" href="./index.html">
-          <img src="./icon.svg" alt="ourbox" />
-          <span>ourbox</span>
+          <img src="./icon.svg" alt="Innerroll" />
+          <span>Innerroll</span>
         </a>
         <nav class="nav-links" aria-label="주요 메뉴">
           <a href="./index.html">소개</a>
@@ -72,8 +72,8 @@
             </p>
             <!-- T-43: Windows는 첫 릴리스(0.2.0)로 열림. macOS는 맥북 실확인(T-U3) 전까지 잠가 둔다. 열 때는 data-release-href를 href로 바꾸고 is-soon·aria-disabled·'출시 준비 중'을 지운다(site/README.md). -->
             <div class="btn-row">
-              <a class="btn btn-primary btn-sm" href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-setup-win64.exe" data-download-guide="dl-guide-win">Windows 설치형 (.exe) 받기</a>
-              <a class="btn btn-soft btn-sm is-soon" aria-disabled="true" data-release-href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-macos-arm64.dmg">macOS Apple Silicon (.dmg) · 출시 준비 중</a>
+              <a class="btn btn-primary btn-sm" href="https://innerroll.com/download/windows" data-download-guide="dl-guide-win">Windows 설치형 (.exe) 받기</a>
+              <a class="btn btn-soft btn-sm is-soon" aria-disabled="true" data-release-href="https://innerroll.com/download/mac">macOS Apple Silicon (.dmg) · 출시 준비 중</a>
             </div>
             <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-2);">Windows 앱은 지금 받을 수 있어요. macOS 앱은 마무리 점검 중이에요. <a href="https://github.com/MoonYoung02/ourbox-releases/releases">모든 버전 보기</a></p>
             <p style="margin:12px 0 0;font-size:13px;color:var(--muted);">
@@ -82,7 +82,7 @@
             <div class="dl-guide" id="dl-guide-win" hidden aria-live="polite">
               <div class="dl-guide-head">
                 <span class="dl-guide-badge">다운로드가 시작됐어요</span>
-                <span class="dl-guide-file">ourbox-setup-win64.exe</span>
+                <span class="dl-guide-file">innerroll-setup-win64.exe</span>
                 <button type="button" class="dl-guide-close" data-close-guide aria-label="설치 안내 닫기">&times;</button>
               </div>
               <div class="dl-guide-warn">
@@ -99,7 +99,7 @@
                 <li>기존 사진·영상 폴더를 복사 없이 연결하면 완료</li>
               </ol>
               <div class="dl-guide-foot">
-                <span>다운로드가 안 시작되나요? <a href="https://github.com/MoonYoung02/ourbox-releases/releases/latest/download/ourbox-setup-win64.exe">직접 다시 받기</a></span>
+                <span>다운로드가 안 시작되나요? <a href="https://innerroll.com/download/windows">직접 다시 받기</a></span>
                 <a href="https://github.com/MoonYoung02/ourbox-releases/releases" target="_blank" rel="noopener noreferrer">SHA-256 · 모든 버전 확인</a>
               </div>
             </div>
@@ -177,7 +177,7 @@
               </p>
               <ul class="plain-list">
                 <li><strong>트레이 우클릭 → 설정…</strong> (macOS는 <strong>상단 메뉴바 아이콘 → 설정…</strong> 또는 앱 창 헤더의 <strong>톱니바퀴</strong>)을 열어요</li>
-                <li><strong>PC를 켜면 ourbox 자동 실행</strong>과 <strong>실행 시 호스팅 자동 시작</strong> 스위치를 켜 두면 로그인할 때 트레이로 조용히 시작돼요</li>
+                <li><strong>PC를 켜면 Innerroll 자동 실행</strong>과 <strong>실행 시 호스팅 자동 시작</strong> 스위치를 켜 두면 로그인할 때 트레이로 조용히 시작돼요</li>
                 <li>잠시 외부 접속을 닫고 싶을 땐 같은 창에서 <strong>호스팅 일시 중지</strong>를 누르면 휴대폰에도 즉시 오프라인으로 표시돼요</li>
               </ul>
               <div class="notice warn">
@@ -197,7 +197,7 @@
                 <li>연결한 폴더는 같은 이름의 <strong>앨범</strong>으로 자동 묶여 앱과 웹에서 바로 탐색할 수 있어요</li>
                 <li>폴더 안에 문서나 압축 파일이 섞여 있어도 사진·영상만 알아서 골라내요</li>
                 <li>제외하고 싶은 하위 폴더가 있으면 클릭 한 번으로 뺄 수 있어요</li>
-                <li>ourbox에서 항목을 삭제해도 원본 파일은 절대 수정·삭제하지 않아요. 읽기 전용(<code>:ro</code>)으로 연결해도 그대로 동작해요</li>
+                <li>Innerroll에서 항목을 삭제해도 원본 파일은 절대 수정·삭제하지 않아요. 읽기 전용(<code>:ro</code>)으로 연결해도 그대로 동작해요</li>
                 <li>탐색기에서 파일 이름을 바꾸거나 옮겨도 자동으로 다시 찾아 댓글·태그를 이어 붙여요</li>
               </ul>
             </div>
@@ -227,7 +227,7 @@
                 <div class="soft-card" style="padding:22px;">
                   <h3 style="font-size:17px;">크롬 확장으로 원클릭 수집</h3>
                   <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
-                    ourbox의 <code>/extension</code>에서 확장 파일을 내려받아 연결 코드만 붙여넣으면 웹에서 본 사진·영상을 단축키 한 번에 모을 수 있어요. 크롬 확장은 같은 PC에 설치된 ourbox 앱을 통해 상자로 저장해요.
+                    Innerroll의 <code>/extension</code>에서 확장 파일을 내려받아 연결 코드만 붙여넣으면 웹에서 본 사진·영상을 단축키 한 번에 모을 수 있어요. 크롬 확장은 같은 PC에 설치된 Innerroll 앱을 통해 상자로 저장해요.
                   </p>
                 </div>
                 <div class="soft-card" style="padding:22px;">
@@ -266,7 +266,7 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <div><strong style="color:var(--ink);">ourbox</strong> · 개인 NAS 주인장 가이드</div>
+        <div><strong style="color:var(--ink);">Innerroll</strong> · 개인 NAS 주인장 가이드</div>
         <div class="footer-links">
           <a href="./index.html">소개</a>
           <a href="./security.html">보안</a>

@@ -1,4 +1,4 @@
 # github.io 하위 경로에서는 검색엔진이 이 파일을 읽지 않는다(도메인 루트만 유효). 자기 도메인으로 옮기면 그대로 쓰인다.
 User-agent: *
 Allow: /
-Sitemap: https://moonyoung02.github.io/ourbox-releases/sitemap.xml
+Sitemap: https://innerroll.com/sitemap.xml

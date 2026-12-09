@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Android 다운로드 — Innerroll</title>
+  <link rel="icon" href="../../icon.svg" type="image/svg+xml" />
+  <style>
+    body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b0b0f;color:#f4f4f6;font:16px/1.6 system-ui,-apple-system,"Pretendard Variable",sans-serif}
+    main{width:min(100% - 2.5rem,30rem);text-align:center}
+    p{color:#c9c8d3}
+    a{color:#a5b4fc}
+  </style>
+</head>
+<body>
+  <main>
+    <h1 style="font-size:20px">Innerroll Android 다운로드</h1>
+    <p id="msg">최신 버전 파일을 찾고 있어요…</p>
+    <p><a id="fallback" href="https://github.com/MoonYoung02/ourbox-releases/releases/latest">다운로드가 안 되면 여기에서 직접 받기</a></p>
+  </main>
+  <script>
+    // 고정 다운로드 주소(ADR-058, T-49): 파일 이름이 바뀌어도(브랜드 변경 등) 끝부분 패턴으로 최신 릴리스 파일을 찾는다.
+    (function () {
+      var pattern = new RegExp("-android-arm64\\.apk$");
+      var msg = document.getElementById("msg");
+      fetch("https://api.github.com/repos/MoonYoung02/ourbox-releases/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
+        .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+        .then(function (rel) {
+          var asset = (rel.assets || []).find(function (a) { return pattern.test(a.name); });
+          if (!asset) { msg.textContent = "Android 버전은 아직 준비 중이에요."; return; }
+          msg.textContent = asset.name + " (" + rel.tag_name + ") 받는 중…";
+          window.location.replace(asset.browser_download_url);
+        })
+        .catch(function () { msg.textContent = "최신 버전 정보를 불러오지 못했어요."; });
+    })();
+  </script>
+</body>
+</html>
