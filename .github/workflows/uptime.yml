@@ -1,0 +1,104 @@
+# Innerroll 서버 다운 알림 (ourbox T-60)
+# 5분마다 공개 주소를 확인하고, 실패가 이어지면 이슈를 열어 저장소 주인에게
+# 알린다(GitHub 앱 푸시 + 이메일). 복구되면 같은 이슈에 댓글을 달고 닫는다.
+# 이 저장소는 공개라 Actions 실행 시간이 무료·무제한이다(비공개 ourbox는 월 2,000분 한도).
+name: Uptime check
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      simulate_down:
+        description: "알림 시험: 첫 번째 주소를 일부러 실패시킴"
+        type: boolean
+        default: false
+
+permissions:
+  issues: write
+
+concurrency:
+  group: uptime
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      ASSIGNEE: MoonYoung02
+      LABEL: uptime-down
+      SIMULATE: ${{ inputs.simulate_down && '1' || '0' }}
+    steps:
+      - name: Check endpoints
+        id: check
+        shell: bash
+        run: |
+          set -u
+          # 이름|주소|응답 본문에 있어야 할 글자(비우면 HTTP 2xx만 확인)
+          targets=(
+            "계정 서버 (집 Ubuntu, api.innerroll.com 경유)|https://api.innerroll.com/health|\"ok\":true"
+            "신호 서버 (OCI 도쿄)|https://api.innerroll.com/health/signal|\"ok\":true"
+            "옛 주소 (duckdns)|https://ourbox-rendezvous.duckdns.org/health/signal|\"ok\":true"
+            "소개 사이트|https://innerroll.com/|"
+          )
+          failed=""
+          for t in "${targets[@]}"; do
+            IFS='|' read -r name url want <<<"$t"
+            if [ "$SIMULATE" = "1" ] && [ "$name" = "${targets[0]%%|*}" ]; then
+              url="https://api.innerroll.com/__uptime_simulated_failure__"
+            fi
+            ok=0; detail=""
+            # 순간 끊김에 울리지 않도록 최대 3번, 20초 간격으로 다시 시도
+            for attempt in 1 2 3; do
+              body=$(curl -sS -m 15 -w '\n%{http_code}' "$url" 2>&1) || true
+              code=$(printf '%s' "$body" | tail -n1)
+              text=$(printf '%s' "$body" | sed '$d' | head -c 200 | tr '\n' ' ')
+              if [[ "$code" =~ ^2 ]] && { [ -z "$want" ] || [[ "$text" == *"$want"* ]]; }; then
+                ok=1; break
+              fi
+              detail="HTTP $code · $text"
+              [ "$attempt" -lt 3 ] && sleep 20
+            done
+            if [ "$ok" = 1 ]; then
+              echo "OK   $name ($url)"
+            else
+              echo "DOWN $name ($url) — $detail"
+              failed+="- **${name}** \`${url}\` — ${detail}"$'\n'
+            fi
+          done
+          {
+            echo "failed<<EOF_FAILED"
+            printf '%s' "$failed"
+            echo "EOF_FAILED"
+          } >>"$GITHUB_OUTPUT"
+
+      - name: Open, update or close the alert issue
+        shell: bash
+        env:
+          FAILED: ${{ steps.check.outputs.failed }}
+        run: |
+          set -euo pipefail
+          now=$(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M KST')
+          run_url="https://github.com/$REPO/actions/runs/$GITHUB_RUN_ID"
+          gh api "repos/$REPO/labels/$LABEL" >/dev/null 2>&1 || \
+            gh api "repos/$REPO/labels" -f name="$LABEL" -f color=d73a4a -f description="서버 다운 알림 (자동)" >/dev/null
+          open=$(gh api "repos/$REPO/issues?state=open&labels=$LABEL&per_page=1" --jq '.[0].number // empty')
+          if [ -n "$FAILED" ]; then
+            if [ -z "$open" ]; then
+              body=$(printf '⚠️ **%s** 기준 아래 주소가 3번 연속 응답하지 않았습니다.\n\n%s\n확인 기록: %s\n\n대처 순서: `rendezvous/deploy/OPERATIONS.md` → \"서버 다운 알림\" 절. 복구되면 이 이슈는 자동으로 닫힙니다.\n\n@%s' "$now" "$FAILED" "$run_url" "$ASSIGNEE")
+              gh api "repos/$REPO/issues" -f title="🔴 Innerroll 서버 응답 없음 ($now)" -f body="$body" \
+                -f "labels[]=$LABEL" -f "assignees[]=$ASSIGNEE" --jq '.html_url'
+            else
+              echo "Issue #$open already open; staying quiet until recovery."
+            fi
+            # exit 1 하지 않음: 실패 실행마다 GitHub가 메일을 보내 5분마다 스팸이 된다
+          elif [ -n "$open" ]; then
+            gh api "repos/$REPO/issues/$open/comments" -f body="✅ $now 모든 주소가 다시 응답합니다. ($run_url)" >/dev/null
+            gh api -X PATCH "repos/$REPO/issues/$open" -f state=closed -f state_reason=completed >/dev/null
+            echo "Recovered; closed #$open"
+          else
+            echo "All OK"
+          fi
