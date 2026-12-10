@@ -205,3 +205,14 @@
     });
   });
 })();
+
+// 베타 안내 pill(#faq-beta)을 누르면 해당 FAQ를 펼친다 (T-61)
+(function () {
+  function openHashDetails() {
+    if (!location.hash) return;
+    var el = document.getElementById(location.hash.slice(1));
+    if (el && el.tagName === 'DETAILS') el.open = true;
+  }
+  window.addEventListener('hashchange', openHashDetails);
+  openHashDetails();
+})();

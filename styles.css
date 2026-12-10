@@ -1518,3 +1518,41 @@ details.faq-item ul {
 .dl-guide-foot a:hover {
   text-decoration: underline;
 }
+
+/* 출시 단계 배지 (T-61, ADR-067) — brand.json release_stage_label이 비면 렌더 단계에서 사라진다 */
+.stage-badge {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 6px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: var(--bg-pill);
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+  vertical-align: middle;
+}
+
+.stage-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+  padding: 5px 12px 5px 6px;
+  border-radius: 999px;
+  background: var(--bg-pill);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.stage-pill .stage-badge {
+  margin-left: 0;
+  background: #fff;
+}
+
+.stage-pill:hover {
+  color: var(--ink);
+}
