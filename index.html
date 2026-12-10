@@ -55,151 +55,177 @@
     </header>
 
     <main>
-      <!-- Hero -->
+      <!-- Hero: 실제 앱 화면 (T-53) -->
       <section class="hero">
         <div class="container">
           <div class="hero-head">
             <h1>
-              포트포워딩·VPN 없이,<br />
-              집 PC·맥·NAS를 우리만의 상자로
+              집에 쌓아둔 사진과 영상,<br />
+              우리끼리 릴스처럼
             </h1>
             <p class="lead">
-              남는 Windows PC·노트북, Mac mini, 미니PC, NAS에 쌓아둔 사진과 영상을<br />
-              가족·연인·지인과 1:1 직통으로, 원본 화질 그대로 나눠 보세요.
+              남는 PC·맥·NAS가 우리만의 상자가 돼요. 포트포워딩·VPN 없이<br class="hide-sm" />
+              가족·연인·친구와 1:1 직통으로, 원본 화질 그대로 나눠 보세요.
             </p>
             <div class="btn-row">
               <a href="./host.html#download" class="btn btn-primary" data-hero-cta="host">내 PC에 상자 만들기</a>
               <a href="./guest.html#app" class="btn btn-soft" data-hero-cta="guest">초대받아 앱 설치하기</a>
             </div>
-            <div class="hero-footnote">Windows 10/11 · macOS (Apple Silicon) · Synology·Linux NAS용 Docker 준비 중 · 외부 웹 포트 개방 0개 · 원본 복사·수정 없음 · 무료로 시작</div>
+            <div class="hero-footnote">Windows 10/11 · macOS (Apple Silicon) · Android 앱 · 외부 웹 포트 개방 0개 · 원본 복사·수정 없음 · 무료로 시작</div>
           </div>
 
-          <!-- Realistic Interactive Product Stage -->
-          <div class="product-stage reveal" id="product-stage">
-            <div class="browser-frame">
-              <div class="browser-top">
-                <div class="mac-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                <div class="addr-pill">
-                  <span class="addr-dot"></span>
-                  <span>우리 가족 상자 · 집 NAS와 1:1 직통</span>
-                </div>
-                <span class="hide-sm">원본 화질</span>
+          <div class="device-stage reveal" aria-label="실제 앱 화면: PC 웹과 Android 릴스 뷰어">
+            <figure class="laptop">
+              <div class="laptop-screen">
+                <img src="./img/app/web_photos.webp" width="1600" height="1000" alt="PC 웹 화면: 친구들 상자의 사진 보관함. 고양이·강아지·친구 사진이 격자로 보인다" />
               </div>
-
-              <div class="app-body">
-                <div class="app-header">
-                  <div class="app-nav-tabs">
-                    <span class="on">영상</span>
-                    <span>사진</span>
-                    <span>태그</span>
-                    <span>확장</span>
-                  </div>
-                  <span class="hide-sm" style="font-size:12px;color:#8b95a1;">NAS 연결 폴더 2개</span>
-                </div>
-
-                <div class="tag-bar">
-                  <button type="button" class="tag-pill on" data-filter-idx="0">전체</button>
-                  <button type="button" class="tag-pill" data-filter-idx="0">#가족여행</button>
-                  <button type="button" class="tag-pill" data-filter-idx="1">#커플</button>
-                  <button type="button" class="tag-pill" data-filter-idx="2">#반려동물</button>
-                </div>
-
-                <div class="gallery-row">
-                  <div class="clip-card selected" data-clip-idx="0">
-                    <div class="clip-art">
-                      <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                        <defs>
-                          <linearGradient id="g0" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stop-color="#2c3556"/>
-                            <stop offset="55%" stop-color="#cf8260"/>
-                            <stop offset="100%" stop-color="#192334"/>
-                          </linearGradient>
-                        </defs>
-                        <rect width="320" height="200" fill="url(#g0)"/>
-                        <circle cx="160" cy="112" r="24" fill="#ffe7c2" opacity="0.88"/>
-                        <path d="M0 132 Q80 122 170 130 T320 126 L320 200 L0 200 Z" fill="#182233"/>
-                        <ellipse cx="160" cy="148" rx="48" ry="4" fill="#f0b67f" opacity="0.35"/>
-                      </svg>
-                      <span class="clip-dur">02:14</span>
-                    </div>
-                    <div class="clip-info">
-                      <strong>협재 바다 해질녘 타임랩스</strong>
-                      <span>4K · 댓글 3</span>
-                    </div>
-                  </div>
-
-                  <div class="clip-card" data-clip-idx="1">
-                    <div class="clip-art">
-                      <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                        <rect width="320" height="200" fill="#121826"/>
-                        <rect x="34" y="24" width="62" height="126" fill="#1b2436"/>
-                        <rect x="220" y="14" width="72" height="136" fill="#172030"/>
-                        <ellipse cx="110" cy="84" rx="13" ry="17" fill="#f59e0b" opacity="0.85"/>
-                        <ellipse cx="206" cy="76" rx="11" ry="15" fill="#fb7185" opacity="0.75"/>
-                        <ellipse cx="110" cy="172" rx="22" ry="5" fill="#f59e0b" opacity="0.22"/>
-                        <ellipse cx="206" cy="168" rx="18" ry="4" fill="#fb7185" opacity="0.2"/>
-                      </svg>
-                      <span class="clip-dur">04:08</span>
-                    </div>
-                    <div class="clip-info">
-                      <strong>비 오는 날 도쿄 골목 산책</strong>
-                      <span>원본 · 댓글 2</span>
-                    </div>
-                  </div>
-
-                  <div class="clip-card" data-clip-idx="2">
-                    <div class="clip-art">
-                      <svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                        <defs>
-                          <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stop-color="#334155"/>
-                            <stop offset="65%" stop-color="#94a3b8"/>
-                            <stop offset="100%" stop-color="#e2e8f0"/>
-                          </linearGradient>
-                        </defs>
-                        <rect width="320" height="200" fill="url(#g2)"/>
-                        <path d="M0 132 Q110 112 220 128 T320 120 L320 200 L0 200 Z" fill="#e2e8f0"/>
-                        <circle cx="80" cy="48" r="3" fill="#fff" opacity="0.85"/>
-                        <circle cx="218" cy="64" r="2.5" fill="#fff" opacity="0.75"/>
-                        <circle cx="148" cy="86" r="3" fill="#fff" opacity="0.8"/>
-                      </svg>
-                      <span class="clip-dur">00:46</span>
-                    </div>
-                    <div class="clip-info">
-                      <strong>우리집 강아지 첫 눈 밟는 날</strong>
-                      <span>60fps · 댓글 5</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Overlaid Mobile Phone -->
-            <div class="phone-frame" aria-label="모바일 릴스 화면 미리보기">
+              <div class="laptop-base" aria-hidden="true"></div>
+            </figure>
+            <figure class="phone phone-overlay">
               <div class="phone-screen">
-                <div class="phone-art" id="phone-art"></div>
-                <div class="phone-scrim"></div>
-                <div class="phone-top">
-                  <span class="phone-chip" id="phone-box">가족 상자</span>
-                  <button type="button" class="speed-btn" id="speed-btn" title="배속 전환">1x</button>
-                </div>
-                <div class="phone-bottom">
-                  <h4 class="phone-title" id="phone-title">협재 바다 해질녘 타임랩스</h4>
-                  <div class="phone-note">
-                    <span class="ts-btn" id="phone-ts" title="눌러서 그 장면으로 이동">00:18</span>
-                    <span id="phone-comment">아빠 여기 하늘 색깔 진짜 예쁘다 다시 보자</span>
+                <video class="phone-media" src="./img/app/android_player.mp4" poster="./img/app/android_player.webp" muted autoplay loop playsinline preload="metadata" aria-label="Android 릴스 뷰어에서 친구들 영상을 넘겨 보는 화면"></video>
+              </div>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- App tour: Android 실제 화면 -->
+      <section class="band-soft" id="app">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="sub-label">앱 둘러보기</div>
+            <h2>폴더 목록이 아니라,<br />앱으로 넘겨 봐요</h2>
+            <p class="lead">아래는 모두 실제 Android 앱 화면이에요. 초대받은 가족·친구는 앱을 열고 Google로 로그인하면 끝이에요.</p>
+          </div>
+
+          <div class="tour reveal" data-tabs>
+            <div class="tab-bar tour-tabs" role="tablist" aria-label="앱 화면 고르기">
+              <button type="button" class="tab-btn active" data-tab="reels">릴스 뷰어</button>
+              <button type="button" class="tab-btn" data-tab="feed">영상 피드</button>
+              <button type="button" class="tab-btn" data-tab="photos">사진</button>
+              <button type="button" class="tab-btn" data-tab="organize">앨범·태그</button>
+              <button type="button" class="tab-btn" data-tab="box">상자·초대</button>
+            </div>
+
+            <div class="tab-panel active" data-panel="reels">
+              <div class="tour-row">
+                <figure class="phone">
+                  <div class="phone-screen">
+                    <video class="phone-media" src="./img/app/android_player.mp4" poster="./img/app/android_player.webp" muted autoplay loop playsinline preload="none" aria-label="릴스 뷰어 화면"></video>
                   </div>
-                  <div class="seek-bar"><div class="seek-fill" id="seek-fill"></div></div>
-                  <div class="phone-foot-row">
-                    <button type="button" class="heart-btn liked" id="heart-btn">
-                      <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
-                      <span id="heart-label">즐겨찾기됨</span>
-                    </button>
-                    <span>좌우 밀어 탐색</span>
-                  </div>
+                </figure>
+                <div class="tour-copy">
+                  <h3>위아래로 넘기고,<br />좌우로 밀어 장면 찾기</h3>
+                  <ul class="check-list">
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>화면을 꾹 누르면 2배속, 좌우 더블탭으로 5초씩 이동</span></li>
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span><code>0:04</code> 같은 장면 댓글을 누르면 그 장면으로 바로 가요</span></li>
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>폰을 눕히면 가로 화면, 소리는 켤 때만 나요</span></li>
+                  </ul>
                 </div>
               </div>
             </div>
+
+            <div class="tab-panel" data-panel="feed">
+              <div class="tour-row">
+                <figure class="phone">
+                  <div class="phone-screen">
+                    <video class="phone-media" src="./img/app/android_feed_videos.mp4" poster="./img/app/android_feed_videos.webp" muted loop playsinline preload="none" aria-label="영상 피드 화면"></video>
+                  </div>
+                </figure>
+                <div class="tour-copy">
+                  <h3>훑어보다 멈추면<br />소리 없이 미리 재생</h3>
+                  <ul class="check-list">
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>추천순·최신순으로, 사람마다 따로 고른 피드</span></li>
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span><code>#친구들</code> <code>#여행</code> 같은 태그로 바로 좁히기</span></li>
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>크게 보는 1열과 한눈에 보는 격자를 한 번에 전환</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" data-panel="photos">
+              <div class="tour-row">
+                <figure class="phone">
+                  <div class="phone-screen">
+                    <img class="phone-media" src="./img/app/android_feed_photos.webp" loading="lazy" alt="사진 피드 화면: 고양이·강아지·친구 사진이 두 줄 격자로 보인다" />
+                  </div>
+                </figure>
+                <div class="tour-copy">
+                  <h3>원본 화질 사진을<br />두 손가락으로 크게</h3>
+                  <ul class="check-list">
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>압축하지 않은 원본 그대로, 최대 4배 확대</span></li>
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>♥를 누르면 '좋아요' 앨범에 저절로 모여요</span></li>
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>폰에서 찍은 사진을 바로 상자에 올리기</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" data-panel="organize">
+              <div class="tour-row">
+                <figure class="phone">
+                  <div class="phone-screen">
+                    <img class="phone-media" src="./img/app/android_organize.webp" loading="lazy" alt="정리 탭 화면: 고양이 집사 일기, 2026 여름 바다 같은 앨범 카드" />
+                  </div>
+                </figure>
+                <div class="tour-copy">
+                  <h3>복사 없이 담는<br />앨범과 태그</h3>
+                  <ul class="check-list">
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>사진 한 장을 여러 앨범에, 파일은 한 번만 보관</span></li>
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>태그는 영상·사진을 섞어서 한 화면에</span></li>
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>NAS에 정리해 둔 폴더는 그대로 앨범이 돼요</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" data-panel="box">
+              <div class="tour-row">
+                <figure class="phone">
+                  <div class="phone-screen">
+                    <img class="phone-media" src="./img/app/android_my.webp" loading="lazy" alt="마이 탭 화면: 내 취향 태그, 호스트 PC 연결, 1회용 초대 링크 만들기와 하은의 입장 요청 승인 버튼" />
+                  </div>
+                </figure>
+                <div class="tour-copy">
+                  <h3>링크 하나로 초대,<br />승인한 사람만 입장</h3>
+                  <ul class="check-list">
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>카톡으로 초대 링크를 보내고, 들어온 요청을 승인</span></li>
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>가족 상자·친구들 상자를 나눠 두고 골라 들어가기</span></li>
+                    <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg><span>멤버·기기를 내보내면 그 자리에서 연결이 끊겨요</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="shot-note">화면 속 사진·영상은 <a href="https://www.pexels.com/license/" rel="noopener" target="_blank">Pexels</a> 무료 샘플이에요.</p>
+        </div>
+      </section>
+
+      <!-- PC web: 실제 웹 화면 -->
+      <section class="band" id="pc">
+        <div class="container">
+          <div class="section-head reveal">
+            <div class="sub-label">PC에서는</div>
+            <h2>큰 화면에서는<br />브라우저로 정리해요</h2>
+            <p class="lead">상자를 연 PC의 트레이 앱이 웹 화면을 열어 줘요. 같은 상자를 넓게 보고, 여러 장을 골라 한 번에 앨범·태그로 정리해요.</p>
+          </div>
+          <div class="pc-tour reveal" data-tabs>
+            <div class="tab-bar" role="tablist" aria-label="PC 화면 고르기">
+              <button type="button" class="tab-btn active" data-tab="pc-videos">영상 보관함</button>
+              <button type="button" class="tab-btn" data-tab="pc-viewer">뷰어·장면 댓글</button>
+              <button type="button" class="tab-btn" data-tab="pc-photos">사진 보관함</button>
+              <button type="button" class="tab-btn" data-tab="pc-albums">앨범</button>
+            </div>
+            <figure class="laptop">
+              <div class="laptop-screen">
+                <img class="tab-panel active" data-panel="pc-videos" src="./img/app/web_videos.webp" width="1600" height="1000" alt="PC 웹 동영상 보관함" />
+                <img class="tab-panel" data-panel="pc-viewer" src="./img/app/web_viewer.webp" width="1600" height="1000" loading="lazy" alt="PC 웹 뷰어: 세로 영상 옆에 앨범·태그·장면 댓글 패널" />
+                <img class="tab-panel" data-panel="pc-photos" src="./img/app/web_photos.webp" width="1600" height="1000" loading="lazy" alt="PC 웹 사진 보관함" />
+                <img class="tab-panel" data-panel="pc-albums" src="./img/app/web_albums.webp" width="1600" height="1000" loading="lazy" alt="PC 웹 앨범 보관함" />
+              </div>
+              <div class="laptop-base" aria-hidden="true"></div>
+            </figure>
           </div>
         </div>
       </section>
@@ -210,273 +236,66 @@
           <div class="statement reveal">
             <p>
               <span class="dim">QuickConnect로 밖에서 보면 4K가 버벅이고,<br />포트포워딩은 불안하고, 부모님 폰에 VPN을 깔아드리긴 어렵고.</span><br />
-              그래서 집 서버와 가족 폰을 1:1로 바로 이었어요.
+              그래서 집 서버와 우리 폰을 1:1로 바로 이었어요.
             </p>
           </div>
         </div>
       </section>
 
-      <!-- Host devices (ADR-046) -->
-      <section class="band" id="hosts">
+      <!-- Core values -->
+      <section class="band" id="why">
         <div class="container">
-          <div style="max-width:640px;margin-bottom:36px;" class="reveal">
-            <div class="sub-label">호스트 기기</div>
-            <h2>집에서 늘 켜 두는 기기라면<br />무엇이든 개인 NAS가 돼요</h2>
-            <p class="lead">
-              전용 NAS가 없어도 괜찮아요. 남는 컴퓨터와 외장하드만 있으면 1분 만에 홈 미디어 서버를 만들 수 있어요.
-            </p>
-          </div>
-          <div class="grid-2 reveal">
-            <div class="soft-card" style="padding:22px;">
-              <h3 style="font-size:17px;">남는 Windows PC · 구형 노트북</h3>
-              <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">외장하드나 DAS를 꽂아 두고 트레이 앱만 설치하면 끝. 명령어나 리눅스 지식이 필요 없어요.</p>
-            </div>
-            <div class="soft-card" style="padding:22px;">
-              <h3 style="font-size:17px;">상시 켜 두는 Mac mini</h3>
-              <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">Apple Silicon용 앱이 메뉴 막대에서 조용히 돌아가요. 전기를 적게 쓰는 맥미니는 홈서버로 딱이에요.</p>
-            </div>
-            <div class="soft-card" style="padding:22px;">
-              <h3 style="font-size:17px;">N100 같은 미니PC</h3>
-              <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">저전력 미니PC에 Windows 앱을 올리면 하루 종일 켜 둬도 부담 없는 가족 서버가 돼요.</p>
-            </div>
-            <div class="soft-card" style="padding:22px;">
-              <h3 style="font-size:17px;">Synology · Linux NAS <span class="status-badge" style="background:var(--bg-pill);color:var(--muted);margin-left:6px;">준비 중</span></h3>
-              <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">같은 엔진을 담은 Docker 이미지로 기존 사진 폴더를 읽기 전용(<code>:ro</code>)으로 연결할 수 있게 준비하고 있어요.</p>
-            </div>
-          </div>
-          <p style="margin:18px 0 0;font-size:14px;color:var(--subtle);">어느 기기든 상시 메모리 20~50MB 수준의 가벼운 단일 엔진으로 돌아가요. <a href="./host.html#devices" class="text-link">기기별 준비 안내 →</a></p>
-        </div>
-      </section>
-
-      <!-- 3 demand scenarios (ADR-046) -->
-      <section class="band-soft" id="scenarios">
-        <div class="container">
-          <div style="max-width:640px;margin-bottom:36px;" class="reveal">
-            <div class="sub-label">이렇게 써요</div>
-            <h2>집 서버 하나로,<br />세 가지 상자를 열어요</h2>
+          <div class="section-head reveal">
+            <div class="sub-label green">달라진 점</div>
+            <h2>어렵던 세 가지를<br />없앴어요</h2>
           </div>
           <div class="grid-3 reveal">
-            <div class="surface-card">
-              <h3 style="font-size:17.5px;">가족·육아 홈서버</h3>
-              <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
-                손주 영상과 여행 4K를 양가 부모님께 화질 그대로. 부모님은 VPN 없이 앱만 열면 릴스처럼 넘겨 봐요.
-                본가·처가·부부 상자를 따로 두고 보기 전용 역할도 줄 수 있어요.
-              </p>
+            <div class="surface-card value-card">
+              <div class="value-num">01</div>
+              <h3>원본 그대로, 1:1 직통</h3>
+              <p>중계 서버를 거치지 않고 집 서버와 폰이 바로 이어져요. 밖에서도 4K 원본을 화질 그대로 봐요.</p>
             </div>
-            <div class="surface-card">
-              <h3 style="font-size:17.5px;">나만의 웹 수집 아카이브</h3>
-              <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
-                크롬 확장 단축키(<code>Alt+S</code>)로 웹에서 본 영상·사진을 바로 모으고, <code>#태그</code>로 골라 밖에서도 폰으로 정주행해요.
-                비밀 상자는 숨기고 생체 잠금으로 지켜요.
-              </p>
+            <div class="surface-card value-card">
+              <div class="value-num">02</div>
+              <h3>포트·VPN·도메인 0개</h3>
+              <p>공유기 설정도, 인터넷에 내건 로그인창도 없어요. 초대받은 기기만 암호화 통로로 들어와요.</p>
+              <a href="./security.html" class="text-link">왜 안전한지 보기 →</a>
             </div>
-            <div class="surface-card">
-              <h3 style="font-size:17.5px;">커플·소모임 원본 상자</h3>
-              <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
-                여행 다녀온 대용량 원본을 외부 클라우드에 올리지 않고 함께 모아요.
-                <code>01:24</code> 같은 장면 댓글로 웃긴 순간을 같이 돌려 봐요.
-              </p>
+            <div class="surface-card value-card">
+              <div class="value-num">03</div>
+              <h3>복사 없이 기존 폴더</h3>
+              <p>NAS·외장하드에 정리해 둔 1~4TB 폴더를 그대로 골라요. 원본은 읽기만 하고 옮기거나 고치지 않아요.</p>
             </div>
           </div>
+          <p class="section-foot"><a href="./security.html#compare" class="text-link">QuickConnect·포트포워딩·VPN과 비교해 보기 →</a></p>
         </div>
       </section>
 
-      <!-- Compare with existing NAS remote access -->
-      <section class="band" id="compare">
+      <!-- Start in 3 steps -->
+      <section class="band-soft" id="start">
         <div class="container">
-          <div style="max-width:640px;margin-bottom:28px;" class="reveal">
-            <div class="sub-label green">기존 방법과 비교</div>
-            <h2>QuickConnect·포트포워딩·VPN,<br />그 사이의 빈틈을 메웠어요</h2>
+          <div class="section-head reveal">
+            <div class="sub-label">시작하기</div>
+            <h2>3단계면 상자가 열려요</h2>
           </div>
-          <p class="scroll-hint" aria-hidden="true">옆으로 밀어 다른 방식과 비교해 보세요 →</p>
-          <div class="table-wrap table-wide reveal">
-            <table>
-              <thead>
-                <tr>
-                  <th>비교 항목</th>
-                  <th>Innerroll</th>
-                  <th>QuickConnect 중계</th>
-                  <th>포트포워딩 + 역프록시</th>
-                  <th>Tailscale 등 VPN</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>밖에서 4K 재생</td>
-                  <td class="hl">1:1 P2P 직통으로 빠름</td>
-                  <td>중계 서버 경유라 느림</td>
-                  <td>빠름</td>
-                  <td>빠름</td>
-                </tr>
-                <tr>
-                  <td>외부에 여는 포트</td>
-                  <td class="hl">웹 포트 0개</td>
-                  <td>없음</td>
-                  <td>80/443 상시 개방</td>
-                  <td>없음</td>
-                </tr>
-                <tr>
-                  <td>가족 폰 준비물</td>
-                  <td class="hl">앱 + Google 로그인만</td>
-                  <td>NAS 전용 앱 · 계정</td>
-                  <td>주소 · 비밀번호</td>
-                  <td>VPN 앱 설치 · 켜 두기</td>
-                </tr>
-                <tr>
-                  <td>원본 폴더</td>
-                  <td class="hl">복사·수정 없음 (<code>:ro</code> 호환)</td>
-                  <td>NAS 앱 방식에 따름</td>
-                  <td>서버 설정에 따름</td>
-                  <td>서버 설정에 따름</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <p style="margin:16px 0 0;"><a href="./security.html#compare" class="text-link">왜 안전한지 구조로 비교해 보기 →</a></p>
-        </div>
-      </section>
-
-      <!-- Story 1: Zero-copy Folders -->
-      <section class="band-soft">
-        <div class="container">
-          <div class="split reveal">
-            <div class="split-copy">
-              <div class="sub-label">기존 폴더 연결</div>
-              <h2>NAS·외장하드에 쌓아둔 1~4TB,<br />복사할 필요 없어요</h2>
-              <p>
-                NAS나 외장하드에 이미 정리해 둔 폴더를 그대로 고르세요.
-                원본 파일은 한 바이트도 옮기거나 고치지 않고, 사진과 영상만 골라 몇 초 만에 띄워요.
-              </p>
-              <ul class="check-list">
-                <li>
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>여러 폴더를 한 번에 연결하고, 빼고 싶은 하위 폴더는 클릭해서 제외해요</span>
-                </li>
-                <li>
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>Innerroll에서 지워도 원본은 그대로예요. 읽기 전용(<code>:ro</code>)으로 연결해도 똑같이 동작해요</span>
-                </li>
-                <li>
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>외장하드를 잠깐 뽑았다 다시 꽂아도 댓글과 하트가 그대로 남아요</span>
-                </li>
-              </ul>
+          <div class="grid-3 reveal">
+            <div class="step-tile">
+              <span class="step-no">1</span>
+              <h3>집 PC·맥에 앱 설치</h3>
+              <p>늘 켜 두는 Windows PC·노트북, Mac mini, N100 미니PC 무엇이든 괜찮아요. 메모리 20~50MB로 가볍게 돌아가요.</p>
             </div>
-
-            <div class="split-visual">
-              <div class="surface-card">
-                <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;">
-                  <strong style="font-size:15.5px;">연결된 내 폴더</strong>
-                  <span style="font-size:12.5px;color:var(--subtle);">원본 복사 없음</span>
-                </div>
-                <div class="folder-item">
-                  <div>
-                    <div class="folder-title">가족 여행 앨범</div>
-                    <div class="folder-meta">D:\Photos\Family · 영상 184 · 사진 1,092</div>
-                  </div>
-                  <span class="status-badge ok">연결됨</span>
-                </div>
-                <div class="folder-item">
-                  <div>
-                    <div class="folder-title">외장하드 4K 영상</div>
-                    <div class="folder-meta">E:\Archive_4K · 영상 62 · 사진 410</div>
-                  </div>
-                  <span class="status-badge off">드라이브 분리됨</span>
-                </div>
-                <p style="margin:14px 0 0;font-size:13px;color:var(--subtle);">
-                  문서나 압축 파일은 알아서 건너뛰고 사진과 영상만 정리해요.
-                </p>
-              </div>
+            <div class="step-tile">
+              <span class="step-no">2</span>
+              <h3>사진·영상 폴더 고르기</h3>
+              <p>여러 폴더를 한 번에 연결하고, 빼고 싶은 하위 폴더는 골라서 제외해요. 문서나 압축 파일은 알아서 건너뛰어요.</p>
+            </div>
+            <div class="step-tile">
+              <span class="step-no">3</span>
+              <h3>초대 링크 보내기</h3>
+              <p>가족·친구는 Android 앱을 깔고 링크를 눌러 Google로 로그인하면 돼요. 초대받은 사람은 언제나 무료예요.</p>
             </div>
           </div>
-        </div>
-      </section>
-
-      <!-- Story 2: Reels & Timestamp Comments -->
-      <section class="band">
-        <div class="container">
-          <div class="split flip reveal">
-            <div class="split-copy">
-              <div class="sub-label">초대받은 가족의 폰</div>
-              <h2>폴더 목록이 아니라,<br />릴스처럼 넘겨 보세요</h2>
-              <p>
-                초대받은 가족은 NAS도 VPN도 몰라도 돼요. Innerroll 앱에서 Google로 로그인하면 바로 열려요.
-                긴 여행 영상도 타임스탬프 댓글로 웃겼던 장면을 바로 찾아 함께 볼 수 있어요.
-              </p>
-              <ul class="check-list">
-                <li>
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>좌우로 밀어 장면 탐색, 화면 꾹 누르면 2배속, 폰을 눕히면 자동 가로 화면</span>
-                </li>
-                <li>
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>즐겨찾기·숨김·추천 피드는 초대받은 사람마다 각자 따로 관리돼요</span>
-                </li>
-                <li>
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
-                  <span>크롬 확장으로 웹에서 발견한 영상·사진도 단축키 한 번에 모아둘 수 있어요</span>
-                </li>
-              </ul>
-            </div>
-
-            <div class="split-visual">
-              <div class="dark-card">
-                <div style="font-size:13px;color:#8b95a1;margin-bottom:14px;">장면 댓글 · 클릭하면 바로 이동해요</div>
-                <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px;">
-                  <span style="font-size:12px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,0.08);color:#e5e8eb;">#가족여행</span>
-                  <span style="font-size:12px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,0.08);color:#e5e8eb;">#제주2026</span>
-                </div>
-                <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:16px;display:flex;flex-direction:column;gap:14px;font-size:14px;line-height:1.55;">
-                  <div>
-                    <div style="font-size:12px;color:#8b95a1;margin-bottom:3px;">지민 · 2분 전</div>
-                    <div><span style="color:#90c2ff;font-weight:700;margin-right:5px;">01:24</span>여기 파도 덮칠 때 다 같이 뛰는 거 다시 봐ㅋㅋ</div>
-                  </div>
-                  <div style="padding-left:14px;border-left:2px solid rgba(255,255,255,0.12);">
-                    <div style="font-size:12px;color:#8b95a1;margin-bottom:3px;">민수 · 방금</div>
-                    <div><span style="color:#90c2ff;font-weight:700;margin-right:5px;">01:31</span>신발 젖은 순간까지 완벽하게 찍혔네</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Story 3: Security -->
-      <section class="band-soft">
-        <div class="container">
-          <div class="split reveal">
-            <div class="split-copy">
-              <div class="sub-label green">완전 비공개</div>
-              <h2>해커가 비밀번호를 뚫기 전에,<br />아예 문을 못 찾게 만들었어요</h2>
-              <p>
-                공유기에 80/443 포트를 열거나 로그인창을 인터넷에 내걸지 않아요.
-                초대받은 가족과 지인의 기기만 집 서버와 1:1 암호화 통로로 직접 연결됩니다.
-              </p>
-              <a href="./security.html" class="text-link">왜 안전한지 더 자세히 보기 →</a>
-            </div>
-
-            <div class="split-visual">
-              <div class="soft-card" style="padding:28px;">
-                <div class="diagram-scroll"><svg viewBox="0 0 460 196" width="100%" role="img" aria-label="내 컴퓨터와 지인 기기 1:1 암호화 연결">
-                  <rect x="6" y="20" width="140" height="84" rx="14" fill="#ffffff" stroke="#e5e8eb" stroke-width="1.5"/>
-                  <text x="76" y="56" text-anchor="middle" font-size="14" font-weight="700" fill="#191f28">집 PC · NAS</text>
-                  <text x="76" y="78" text-anchor="middle" font-size="11.5" fill="#8b95a1">파일은 여기만 보관</text>
-
-                  <rect x="314" y="20" width="140" height="84" rx="14" fill="#ffffff" stroke="#e5e8eb" stroke-width="1.5"/>
-                  <text x="384" y="56" text-anchor="middle" font-size="14" font-weight="700" fill="#191f28">초대받은 기기</text>
-                  <text x="384" y="78" text-anchor="middle" font-size="11.5" fill="#8b95a1">초대 코드로만 입장</text>
-
-                  <line x1="146" y1="62" x2="314" y2="62" stroke="#03b26c" stroke-width="2.4"/>
-                  <rect x="174" y="46" width="112" height="32" rx="16" fill="#edfbf4"/>
-                  <text x="230" y="66" text-anchor="middle" font-size="11.5" font-weight="700" fill="#027a48">1:1 직접 암호화</text>
-
-                  <rect x="108" y="136" width="244" height="42" rx="12" fill="#fef3f2"/>
-                  <text x="230" y="162" text-anchor="middle" font-size="12" font-weight="600" fill="#d92d20">외부 인터넷 · 검색 봇은 접근 자체 불가</text>
-                </svg></div>
-              </div>
-            </div>
-          </div>
+          <p class="section-foot">Synology·Linux NAS용 Docker는 준비 중이에요. <a href="./host.html#devices" class="text-link">기기별 준비 안내 →</a></p>
         </div>
       </section>
 
