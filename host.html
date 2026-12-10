@@ -185,6 +185,30 @@
               <div class="notice warn">
                 <strong>절전 방지 옵션도 함께 켜 두세요.</strong> 설정 창에서 <strong>PC 절전 방지</strong>를 켜 두면 화면은 꺼져도 지인 접속이 유지돼요. PC가 직접 절전 모드로 들어가면 휴대폰에 즉시 "꺼져 있거나 절전 중"으로 안내되고, 깨어나면 자동으로 다시 연결됩니다.
               </div>
+
+              <h3 id="wake" style="font-size:18px;margin-top:22px;">절전 중인 PC를 밖에서 깨우기 (Windows, 주인장 전용)</h3>
+              <p style="font-size:15.5px;color:var(--muted);margin:0 0 10px;">
+                전기를 아끼려고 PC를 재워 두어도, 밖에서 앱의 <strong>PC 깨우기</strong> 버튼 한 번으로 켜고 호스팅을 이어 갈 수 있어요.
+              </p>
+              <ul class="plain-list">
+                <li>PC를 <strong>랜선으로 공유기에 연결</strong>해 두세요(Wi-Fi는 PC에 따라 안 될 수 있어요)</li>
+                <li>설정 창 <strong>밖에서 이 PC 깨우기</strong>를 켜고, 빨간 항목이 있으면 안내대로 고쳐요. <strong>랜카드 깨우기 허용</strong> 버튼은 누를 때만 관리자 승인 창이 떠요</li>
+                <li><strong>연결 시험</strong>으로 바깥에서 PC까지 길이 열려 있는지 확인해요. 공유기 UPnP가 꺼져 있으면 공유기 관리 화면에서 켜거나 UDP 47009번을 이 PC로 포트포워딩해요</li>
+                <li>PC를 끌 때 <strong>시스템 종료 대신 절전</strong>을 쓰고, <strong>PC 절전 방지</strong>는 꺼 두세요</li>
+                <li>휴대폰 앱이나 계정 페이지에서 꺼진 내 상자에 <strong>PC 깨우기</strong>를 누르면 보통 10~40초 안에 다시 온라인이 돼요</li>
+              </ul>
+              <details style="margin-top:12px;">
+                <summary><strong>완전히 끈(시스템 종료) PC도 켤 수 있나요?</strong></summary>
+                <p style="font-size:15px;color:var(--muted);">
+                  Innerroll 버튼으로는 지원하지 않아요. Windows는 완전 종료 상태에서 랜카드 깨우기를 끄고, 켜진 뒤에도 로그인 화면에서 멈추기 때문이에요. 꼭 필요하다면 아래 방법을 써 보세요.
+                </p>
+                <ul class="plain-list">
+                  <li><strong>공유기 원격 부팅(WOL)</strong>: ipTIME 등 공유기 앱의 원격 켜기 기능. BIOS에서 Wake on LAN을 켜고 ErP(대기전력 절약)를 끄고, Windows <strong>빠른 시작 켜기</strong>를 꺼야 해요</li>
+                  <li><strong>스마트 플러그 + BIOS "AC 전원 복구 시 켜기"</strong>: 플러그를 껐다 켜면 PC가 부팅돼요(켜져 있을 때 누르면 강제 종료되니 주의)</li>
+                  <li><strong>Intel vPro(AMT)</strong>: 업무용 PC라면 관리 도구로 원격 전원 제어가 가능해요</li>
+                  <li>켜진 뒤 호스팅이 자동으로 시작되려면 Windows 자동 로그인이 필요해요. 보안이 약해지니 신중하게 결정하세요</li>
+                </ul>
+              </details>
             </div>
 
             <div class="doc-section" id="s2">
