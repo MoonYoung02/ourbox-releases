@@ -76,7 +76,7 @@
               <a class="btn btn-primary btn-sm" href="https://innerroll.com/download/windows" data-download-guide="dl-guide-win">Windows 설치형 (.exe) 받기</a>
               <a class="btn btn-soft btn-sm is-soon" aria-disabled="true" data-release-href="https://innerroll.com/download/mac">macOS Apple Silicon (.dmg) · 출시 준비 중</a>
             </div>
-            <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-2);">Windows 앱은 지금 받을 수 있어요 (베타 버전). macOS 앱은 마무리 점검 중이에요. <a href="https://github.com/MoonYoung02/ourbox-releases/releases">모든 버전 보기</a></p>
+            <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-2);">Windows 앱은 지금 받을 수 있어요 (베타 버전). macOS 앱은 마무리 점검 중이에요. <a href="https://github.com/MoonYoung02/ourbox-releases/releases" style="color:var(--blue);font-weight:600;">모든 버전 보기 →</a></p>
             <p style="margin:12px 0 0;font-size:13px;color:var(--muted);">
               Windows 10/11 64비트 · macOS 12+ (Apple Silicon, FFmpeg·yt-dlp 번들 내장). Synology·Linux NAS용 Docker 이미지는 준비 중이에요. 첫 실행 시 Windows "PC 보호" 창이 뜨면 <strong>추가 정보 → 실행</strong>을, macOS Gatekeeper 경고가 뜨면 <strong>Control-클릭(우클릭) → 열기</strong>(Sequoia 이상은 <strong>시스템 설정 → 개인정보 보호 및 보안 → 확인 없이 열기</strong>)를 눌러 주세요(코드 서명 전이라 나타나요).
             </p>
@@ -183,7 +183,7 @@
                 <li>잠시 외부 접속을 닫고 싶을 땐 같은 창에서 <strong>호스팅 일시 중지</strong>를 누르면 휴대폰에도 즉시 오프라인으로 표시돼요</li>
               </ul>
               <div class="notice warn">
-                <strong>절전 방지 옵션도 함께 켜 두세요.</strong> 설정 창에서 <strong>PC 절전 방지</strong>를 켜 두면 화면은 꺼져도 지인 접속이 유지돼요. PC가 직접 절전 모드로 들어가면 휴대폰에 즉시 "꺼져 있거나 절전 중"으로 안내되고, 깨어나면 자동으로 다시 연결됩니다.
+                <strong>절전 방지 옵션도 함께 켜 두세요.</strong> 설정에서 <strong>PC 절전 방지</strong>를 켜 두면 화면은 꺼져도 지인 접속이 유지돼요. PC가 직접 절전 모드로 들어가면 휴대폰에 즉시 "꺼져 있거나 절전 중"으로 안내되고, 깨어나면 자동으로 다시 연결됩니다.
               </div>
 
               <h3 id="wake" style="font-size:18px;margin-top:22px;">절전 중인 PC를 밖에서 깨우기 (Windows, 주인장 전용)</h3>
@@ -192,7 +192,7 @@
               </p>
               <ul class="plain-list">
                 <li>PC를 <strong>랜선으로 공유기에 연결</strong>해 두세요(Wi-Fi는 PC에 따라 안 될 수 있어요)</li>
-                <li>설정 창 <strong>밖에서 이 PC 깨우기</strong>를 켜고, 빨간 항목이 있으면 안내대로 고쳐요. <strong>랜카드 깨우기 허용</strong> 버튼은 누를 때만 관리자 승인 창이 떠요</li>
+                <li>설정의 <strong>PC 깨우기</strong>를 켜고, 빨간 항목이 있으면 안내대로 고쳐요. <strong>랜카드 깨우기 허용</strong> 버튼은 누를 때만 관리자 승인 창이 떠요</li>
                 <li><strong>연결 시험</strong>으로 바깥에서 PC까지 길이 열려 있는지 확인해요. 공유기 UPnP가 꺼져 있으면 공유기 관리 화면에서 켜거나 UDP 47009번을 이 PC로 포트포워딩해요</li>
                 <li>PC를 끌 때 <strong>시스템 종료 대신 절전</strong>을 쓰고, <strong>PC 절전 방지</strong>는 꺼 두세요</li>
                 <li>휴대폰 앱이나 계정 페이지에서 꺼진 내 상자에 <strong>PC 깨우기</strong>를 누르면 보통 10~40초 안에 다시 온라인이 돼요</li>
@@ -259,7 +259,7 @@
                 <div class="soft-card" style="padding:22px;">
                   <h3 style="font-size:17px;">업그레이드 · 다른 PC로 10분 이전</h3>
                   <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
-                    앱을 새 버전으로 덮어써도 데이터 폴더(<code>%LOCALAPPDATA%\ourbox\data</code> 또는 <code>~/Library/Application Support/ourbox/data</code>)는 그대로 보존돼요. 같은 운영체제의 미니PC로 서버를 옮길 때도 데이터 폴더만 복사하면 이어집니다.
+                    앱을 새 버전으로 덮어써도 데이터 폴더(<code>%LOCALAPPDATA%\Innerroll\data</code> 또는 <code>~/Library/Application Support/Innerroll/data</code>)는 그대로 보존돼요. 같은 운영체제의 미니PC로 서버를 옮길 때도 데이터 폴더만 복사하면 이어집니다.
                   </p>
                 </div>
               </div>
