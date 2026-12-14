@@ -20,10 +20,14 @@
     <link rel="apple-touch-icon" href="./icon-512.png" />
     <link rel="stylesheet" href="./styles.css" />
     <link rel="canonical" href="https://innerroll.com/" />
+    <link rel="alternate" hreflang="ko" href="https://innerroll.com/" />
+    <link rel="alternate" hreflang="en" href="https://innerroll.com/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/" />
     <meta name="theme-color" content="#312e81" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Innerroll" />
     <meta property="og:locale" content="ko_KR" />
+    <meta property="og:locale:alternate" content="en_US" />
     <meta property="og:title" content="Innerroll — 집에서 굴리는 내 PC·맥·NAS를 우리끼리만의 1:1 직통 상자로" />
     <meta property="og:description" content="포트포워딩·도메인·VPN 없이, 남는 Windows PC·Mac mini·미니PC·Synology/Linux NAS에 쌓아둔 사진과 영상을 가족·연인·지인과 1:1 P2P 직통으로 원본 그대로 나눠 보세요." />
     <meta property="og:url" content="https://innerroll.com/" />
@@ -46,14 +50,19 @@
           <a href="./security.html">보안</a>
           <a href="./host.html">만들기</a>
           <a href="./guest.html" class="nav-cta">초대받으셨나요?</a>
+          <a href="./en/" class="lang-switch" lang="en" hreflang="en" data-lang-switch="en" aria-label="Switch to English">EN</a>
         </nav>
-        <button id="nav-toggle" class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">메뉴</button>
+        <div class="nav-actions">
+          <a href="./en/" class="lang-switch-mobile" lang="en" hreflang="en" data-lang-switch="en" aria-label="Switch to English">EN</a>
+          <button id="nav-toggle" class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false">메뉴</button>
+        </div>
       </div>
       <div id="mobile-menu" class="mobile-menu">
         <a href="./index.html" class="active">소개</a>
         <a href="./security.html">보안</a>
         <a href="./host.html">만들기</a>
         <a href="./guest.html">초대받으셨나요?</a>
+        <a href="./en/" class="lang-switch-item" lang="en" hreflang="en" data-lang-switch="en">English</a>
       </div>
     </header>
 
@@ -75,7 +84,7 @@
               <a href="./host.html#download" class="btn btn-primary" data-hero-cta="host">내 PC에 상자 만들기</a>
               <a href="./guest.html#app" class="btn btn-soft" data-hero-cta="guest">초대받아 앱 설치하기</a>
             </div>
-            <div class="hero-footnote">Windows 10/11 · macOS (Apple Silicon) · Android 앱 · 외부 웹 포트 개방 0개 · 원본 복사·수정 없음 · 무료로 시작</div>
+            <div class="hero-footnote">Windows 10/11 · Android 앱 (macOS·iPhone 준비 중) · 외부 웹 포트 개방 0개 · 원본 복사·수정 없음 · 무료로 시작</div>
           </div>
 
           <div class="device-stage reveal" aria-label="실제 앱 화면: PC 웹과 Android 릴스 뷰어">
@@ -420,6 +429,7 @@
           <a href="./tailscale.html">방화벽/DERP 안내</a>
           <a href="./privacy.html">개인정보처리방침</a>
           <a href="https://api.innerroll.com/feedback?app=site" target="_blank" rel="noopener">의견 보내기</a>
+          <a href="./en/" lang="en" hreflang="en" data-lang-switch="en">English</a>
         </div>
       </div>
     </footer>

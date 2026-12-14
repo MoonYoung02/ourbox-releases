@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Firewall &amp; Restricted Network Guide (Tailscale) — Innerroll</title>
+    <meta
+      name="description"
+      content="Optional free Tailscale fallback guide for strict corporate firewalls or carrier networks where direct 1:1 P2P connections are blocked."
+    />
+    <link rel="icon" type="image/svg+xml" href="../icon.svg" />
+    <link rel="apple-touch-icon" href="../icon-512.png" />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="canonical" href="https://innerroll.com/en/tailscale.html" />
+    <link rel="alternate" hreflang="ko" href="https://innerroll.com/tailscale.html" />
+    <link rel="alternate" hreflang="en" href="https://innerroll.com/en/tailscale.html" />
+    <link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/tailscale.html" />
+    <meta name="theme-color" content="#312e81" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Innerroll" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:title" content="Firewall &amp; Restricted Network Guide (Tailscale) — Innerroll" />
+    <meta property="og:description" content="Optional free Tailscale fallback guide when direct 1:1 P2P is blocked by strict firewalls or cellular NAT." />
+    <meta property="og:url" content="https://innerroll.com/en/tailscale.html" />
+    <meta property="og:image" content="https://innerroll.com/og-image-en.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="./index.html">
+          <img src="../icon.svg" alt="Innerroll" />
+          <span>Innerroll</span><span class="stage-badge" title="Beta preview before general release">Beta</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="./index.html">Overview</a>
+          <a href="./security.html">Security</a>
+          <a href="./host.html">Host Setup</a>
+          <a href="./guest.html" class="nav-cta">Invited?</a>
+          <a href="../tailscale.html" class="lang-switch" lang="ko" hreflang="ko" data-lang-switch="ko" aria-label="한국어로 보기">한국어</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="../tailscale.html" class="lang-switch-mobile" lang="ko" hreflang="ko" data-lang-switch="ko" aria-label="한국어로 보기">한국어</a>
+          <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">Menu</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="./index.html">Overview</a>
+        <a href="./security.html">Security</a>
+        <a href="./host.html">Host Setup</a>
+        <a href="./guest.html">Invited?</a>
+        <a href="../tailscale.html" class="lang-switch-item" lang="ko" hreflang="ko" data-lang-switch="ko">한국어</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" style="padding-bottom:44px;">
+        <div class="container-narrow">
+          <div class="sub-label">Firewalls · Restricted Networks (Optional)</div>
+          <h1>Blocked on a strict network?<br />Bridge through free Tailscale</h1>
+          <p class="lead">
+            On home Wi-Fi and most mobile networks, Innerroll connects directly with zero extra apps.
+            Follow this guide only when a strict corporate firewall or carrier NAT blocks direct P2P and requires a DERP relay.
+          </p>
+        </div>
+      </section>
+
+      <section class="band band-tight">
+        <div class="container-narrow" data-tabs>
+          <div class="tab-bar" role="tablist">
+            <button type="button" class="tab-btn active" data-tab="ts-guest">Invited Guest (2 min)</button>
+            <button type="button" class="tab-btn" data-tab="ts-host">Host PC Setup</button>
+          </div>
+
+          <div class="tab-panel active" data-panel="ts-guest" id="guest-checklist" data-storage-key="ourbox_ts_v3">
+            <div class="progress-wrap">
+              <div class="progress-top">
+                <span id="guest-progress-label">0 / 3 done</span>
+                <span style="font-size:12.5px;font-weight:500;color:var(--subtle);">One-time setup</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" id="guest-progress-fill"></div>
+              </div>
+            </div>
+
+            <div class="step-card">
+              <div class="step-header">
+                <span class="step-circle">1</span>
+                <h3>Install the free Tailscale app and sign in</h3>
+              </div>
+              <p style="margin:0 0 16px;font-size:15px;color:var(--muted);">
+                Install Tailscale for your device and sign in with your Google or Apple account.
+              </p>
+              <div class="btn-row">
+                <a href="https://apps.apple.com/app/tailscale/id1470499037" target="_blank" rel="noopener noreferrer" class="btn btn-soft btn-sm">iPhone / iPad</a>
+                <a href="https://play.google.com/store/apps/details?id=com.tailscale.ipn" target="_blank" rel="noopener noreferrer" class="btn btn-soft btn-sm">Android</a>
+                <a href="https://tailscale.com/download" target="_blank" rel="noopener noreferrer" class="btn btn-soft btn-sm">Windows / Mac</a>
+              </div>
+              <div class="notice">
+                Your phone's photos and browsing history are never shared with the host, and your regular web or YouTube speeds are unaffected.
+              </div>
+              <label class="check-btn">
+                <input type="checkbox" data-step="t1" />
+                Step 1 complete
+              </label>
+            </div>
+
+            <div class="step-card">
+              <div class="step-header">
+                <span class="step-circle">2</span>
+                <h3>Accept the share link and toggle Tailscale on</h3>
+              </div>
+              <p style="margin:0;font-size:15px;color:var(--muted);">
+                Open the <strong>Tailscale share link</strong> sent by the host, click <strong>Accept</strong>, and turn on the toggle at the top of the Tailscale app.
+              </p>
+              <label class="check-btn">
+                <input type="checkbox" data-step="t2" />
+                Step 2 complete
+              </label>
+            </div>
+
+            <div class="step-card">
+              <div class="step-header">
+                <span class="step-circle">3</span>
+                <h3>Return to Innerroll and start watching</h3>
+              </div>
+              <p style="margin:0;font-size:15px;color:var(--muted);">
+                Your Innerroll app will now connect reliably even behind strict corporate firewalls or carrier NATs.
+              </p>
+              <label class="check-btn">
+                <input type="checkbox" data-step="t3" />
+                Step 3 complete
+              </label>
+            </div>
+          </div>
+
+          <div class="tab-panel" data-panel="ts-host">
+            <div class="surface-card" style="margin-bottom:16px;">
+              <h3>1. Enable the private HTTPS proxy</h3>
+              <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
+                In the Tailscale admin console under <code>DNS</code>, enable <strong>MagicDNS</strong> and <strong>HTTPS Certificates</strong>, then run this command once on your host PC:
+              </p>
+              <div class="code-box">
+                <div class="code-top">
+                  <span>PowerShell (persists across reboots)</span>
+                  <button type="button" class="copy-btn" data-copy-target="cmd-ts-serve">Copy</button>
+                </div>
+                <pre id="cmd-ts-serve">tailscale serve --bg http://127.0.0.1:8421</pre>
+              </div>
+            </div>
+
+            <div class="surface-card" style="margin-bottom:16px;">
+              <h3>2. Restrict shared guests to port 443 only (recommended)</h3>
+              <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
+                Add this rule in <a href="https://login.tailscale.com/admin/acls" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:600;">Tailscale Access Controls</a> so shared guests can never reach any other folder or port on your PC:
+              </p>
+              <div class="code-box">
+                <div class="code-top">
+                  <span>Access Controls JSON (replace IP with your PC's Tailscale IP)</span>
+                  <button type="button" class="copy-btn" data-copy-target="cmd-ts-acl">Copy</button>
+                </div>
+                <pre id="cmd-ts-acl">{
+  "grants": [
+    {
+      "src": ["autogroup:member"],
+      "dst": ["*"],
+      "ip": ["*"]
+    },
+    {
+      "src": ["autogroup:shared"],
+      "dst": ["100.x.y.z"],
+      "ip": ["443"]
+    }
+  ]
+}</pre>
+              </div>
+            </div>
+
+            <div class="surface-card">
+              <h3>3. Share only this machine with guests</h3>
+              <ul class="plain-list">
+                <li>In <a href="https://login.tailscale.com/admin/machines" target="_blank" rel="noopener noreferrer" style="color:var(--blue);font-weight:600;">Tailscale Machines</a>, click <code>⋯</code> → <strong>Share...</strong> next to this PC and copy the link</li>
+                <li>Paste the link into the Tailscale field in Innerroll <code>/admin</code> so it's included automatically when copying invites</li>
+                <li>To revoke access later, remove the Tailscale share and disable the user in <code>/admin</code></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="soft-card" style="margin-top:28px;">
+            <h3 style="font-size:17px;">Why doesn't Innerroll operate its own paid relay (DERP) servers?</h3>
+            <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
+              Running central media relay servers would route private videos through our infrastructure and incur ongoing bandwidth bills.
+              By defaulting to free direct P2P and offering battle-tested free Tailscale only when a firewall blocks direct paths, Innerroll protects both your privacy and its no-subscription model.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div><strong style="color:var(--ink);">Innerroll</strong> · Firewall / DERP Guide</div>
+        <div class="footer-links">
+          <a href="./index.html">Overview</a>
+          <a href="./security.html">Security</a>
+          <a href="./host.html">Host Setup</a>
+          <a href="./guest.html">Guest Guide</a>
+          <a href="./tailscale.html">Firewall / DERP</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="https://api.innerroll.com/feedback?app=site" target="_blank" rel="noopener">Feedback</a>
+          <a href="../tailscale.html" lang="ko" hreflang="ko" data-lang-switch="ko">한국어</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../app.js"></script>
+    <!-- Cloudflare Web Analytics (쿠키 없음, T-48/ADR-054) --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c3bc6ff28191472eb519d0e0f289d96b"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>

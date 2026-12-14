@@ -15,24 +15,57 @@
 </head>
 <body>
   <main>
-    <h1 style="font-size:20px">Innerroll Windows 다운로드</h1>
+    <h1 id="dl-title" style="font-size:20px">Innerroll Windows 다운로드</h1>
     <p id="msg">최신 버전 파일을 찾고 있어요…</p>
     <p><a id="fallback" href="https://github.com/MoonYoung02/ourbox-releases/releases/latest">다운로드가 안 되면 여기에서 직접 받기</a></p>
   </main>
   <script>
     // 고정 다운로드 주소(ADR-058, T-49): 파일 이름이 바뀌어도(브랜드 변경 등) 끝부분 패턴으로 최신 릴리스 파일을 찾는다.
     (function () {
-      var pattern = new RegExp("-setup-win64\\.exe$");
+      var queryLang = "";
+      try {
+        queryLang = new URLSearchParams(window.location.search).get("lang") || "";
+      } catch (e) {}
+      var prefLang = "";
+      try {
+        prefLang = localStorage.getItem("ourbox_lang_pref") || "";
+      } catch (e) {}
+      var lang;
+      if (queryLang === "en" || queryLang === "ko") {
+        lang = queryLang;
+      } else if (prefLang === "en" || prefLang === "ko") {
+        lang = prefLang;
+      } else {
+        lang = (navigator.language || "").toLowerCase().indexOf("ko") === 0 ? "ko" : "en";
+      }
+
+      var isEn = lang === "en";
       var msg = document.getElementById("msg");
+      if (isEn) {
+        document.documentElement.lang = "en";
+        document.title = "Download Windows — Innerroll";
+        document.getElementById("dl-title").textContent = "Download Innerroll for Windows";
+        msg.textContent = "Finding the latest release…";
+        document.getElementById("fallback").textContent = "Download manually from GitHub Releases";
+      }
+
+      var pattern = new RegExp("-setup-win64\\.exe$");
       fetch("https://api.github.com/repos/MoonYoung02/ourbox-releases/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
         .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
         .then(function (rel) {
           var asset = (rel.assets || []).find(function (a) { return pattern.test(a.name); });
-          if (!asset) { msg.textContent = "Windows 버전은 아직 준비 중이에요."; return; }
-          msg.textContent = asset.name + " (" + rel.tag_name + ") 받는 중…";
+          if (!asset) {
+            msg.textContent = isEn ? "Windows build is coming soon." : "Windows 버전은 아직 준비 중이에요.";
+            return;
+          }
+          msg.textContent = isEn
+            ? "Downloading " + asset.name + " (" + rel.tag_name + ")…"
+            : asset.name + " (" + rel.tag_name + ") 받는 중…";
           window.location.replace(asset.browser_download_url);
         })
-        .catch(function () { msg.textContent = "최신 버전 정보를 불러오지 못했어요."; });
+        .catch(function () {
+          msg.textContent = isEn ? "Could not load latest release info." : "최신 버전 정보를 불러오지 못했어요.";
+        });
     })();
   </script>
 </body>

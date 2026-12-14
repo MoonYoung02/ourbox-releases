@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Innerroll</title>
+    <meta
+      name="description"
+      content="Learn what minimal account and connection data Innerroll processes, how long it is retained, and how to delete your account and data."
+    />
+    <link rel="icon" type="image/svg+xml" href="../icon.svg" />
+    <link rel="apple-touch-icon" href="../icon-512.png" />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="canonical" href="https://innerroll.com/en/privacy.html" />
+    <link rel="alternate" hreflang="ko" href="https://innerroll.com/privacy.html" />
+    <link rel="alternate" hreflang="en" href="https://innerroll.com/en/privacy.html" />
+    <link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/privacy.html" />
+    <meta name="theme-color" content="#312e81" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Innerroll" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:title" content="Privacy Policy — Innerroll" />
+    <meta property="og:description" content="Learn what minimal data Innerroll processes, how long it is retained, and how to delete your account." />
+    <meta property="og:url" content="https://innerroll.com/en/privacy.html" />
+    <meta property="og:image" content="https://innerroll.com/og-image-en.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="./index.html">
+          <img src="../icon.svg" alt="Innerroll" />
+          <span>Innerroll</span><span class="stage-badge" title="Beta preview before general release">Beta</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="./index.html">Overview</a>
+          <a href="./security.html">Security</a>
+          <a href="./host.html">Host Setup</a>
+          <a href="./guest.html" class="nav-cta">Invited?</a>
+          <a href="../privacy.html" class="lang-switch" lang="ko" hreflang="ko" data-lang-switch="ko" aria-label="한국어로 보기">한국어</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="../privacy.html" class="lang-switch-mobile" lang="ko" hreflang="ko" data-lang-switch="ko" aria-label="한국어로 보기">한국어</a>
+          <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">Menu</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="./index.html">Overview</a>
+        <a href="./security.html">Security</a>
+        <a href="./host.html">Host Setup</a>
+        <a href="./guest.html">Invited?</a>
+        <a href="../privacy.html" class="lang-switch-item" lang="ko" hreflang="ko" data-lang-switch="ko">한국어</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" style="padding-bottom:28px;">
+        <div class="container-narrow">
+          <div class="sub-label">Privacy Policy</div>
+          <h1>Innerroll Privacy Policy</h1>
+          <p class="lead">
+            Innerroll never uploads your photos or videos to operator servers. Because your media stays at home, the personal data we process is strictly limited to what is required for sign-in and peer-to-peer box connections.
+          </p>
+          <p style="margin:14px 0 0;font-size:14px;color:var(--subtle);">Effective Date: December 12, 2026</p>
+        </div>
+      </section>
+
+      <section class="band band-tight">
+        <div class="container-narrow legal">
+          <div class="doc-section">
+            <h2>1. Scope</h2>
+            <p>
+              This policy applies to personal information processed by the operator of Innerroll ("Operator") across the Innerroll account and rendezvous servers and Innerroll apps (Android app, Windows and macOS desktop apps, and Chrome extension).
+            </p>
+            <p>
+              <strong>Photos, videos, comments, and favorites inside a box are stored exclusively on the host's own PC or NAS—never on Operator servers.</strong>
+              The Operator does not receive, view, or store your media content. Data inside a box is managed by that box's host.
+            </p>
+          </div>
+
+          <div class="doc-section">
+            <h2>2. Information We Collect and Why</h2>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Data</th><th>Purpose</th><th>Retention</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td data-label="Data">Google account unique ID (sub), display name, account creation timestamp</td><td data-label="Purpose">To create your Innerroll account via Google Sign-In and show your name in box member lists and join requests</td><td data-label="Retention">Until account deletion (delete anytime in-app or on the account page)</td></tr>
+                  <tr><td data-label="Data">Box metadata (box name, owner account, creation timestamp) and memberships (role, join date, expiration)</td><td data-label="Purpose">To enforce who is authorized to access each box</td><td data-label="Retention">Until the box is deleted or membership is removed</td></tr>
+                  <tr><td data-label="Data">Invite links and join request records</td><td data-label="Purpose">To let hosts approve or decline join requests (invite tokens themselves are stored only as cryptographic hashes)</td><td data-label="Retention">Until box or account deletion (invite links expire automatically after 7 days)</td></tr>
+                  <tr><td data-label="Data">Device public key, device name (e.g., phone model), first &amp; last seen timestamps</td><td data-label="Purpose">To enforce per-account device limits and issue direct P2P connection tickets to verified devices</td><td data-label="Retention">Automatically removed after 60 days of inactivity</td></tr>
+                  <tr><td data-label="Data">Host binding credentials (host device public key, hashed registration secret)</td><td data-label="Purpose">To verify that your home PC or NAS is the authorized server for your box</td><td data-label="Retention">Until the host is unbound</td></tr>
+                  <tr><td data-label="Data">Only when a host enables "Wake PC remotely": network adapter MAC address, home public IP address, mapped router UDP port, and last registration/wake timestamp</td><td data-label="Purpose">To send a Wake-on-LAN packet through your home router when you tap "Wake PC" in the app. Usable only by the box owner and for no other purpose</td><td data-label="Retention">Until the feature is turned off or the host is unbound/replaced (refreshed every 30 minutes while enabled)</td></tr>
+                  <tr><td data-label="Data">Only when push notifications are enabled on mobile: FCM registration token, device type, app version, device timezone offset, per-box notification settings &amp; quiet hours, and unread new item counts (per-box counts only)</td><td data-label="Purpose">To notify you when new photos or videos arrive while the app is closed. No titles, files, or previews are sent; uploader identity is checked transiently to avoid notifying the uploader of their own upload and is not stored</td><td data-label="Retention">Token is deleted immediately when notifications are turned off or on sign-out, and purged after 60 days of app inactivity; counts clear when you open the box</td></tr>
+                  <tr><td data-label="Data">Hashed login sessions and one-time login verification state tokens</td><td data-label="Purpose">To keep you signed in securely</td><td data-label="Retention">Until session expiration (7 days web, 30 days desktop/extension); one-time tokens expire within 10 minutes</td></tr>
+                  <tr><td data-label="Data">Pro entitlement records (transaction ID, product, status)</td><td data-label="Purpose">To activate and verify Pro lifetime features on your account</td><td data-label="Retention">While active, and thereafter for the statutory record period (5 years under applicable law)</td></tr>
+                  <tr><td data-label="Data">Feedback submissions (category, message, app &amp; OS versions, timestamp; plus domain &amp; detected media count if opened via the Chrome extension's report link, editable before sending), and if you opt in: 1 screenshot, device metadata (model, screen size, language, timezone, browser info), and reply email</td><td data-label="Purpose">To diagnose bugs and optionally reply. Submissions are anonymous and not linked to your account. Sender IP is counted in memory only for 1 day to prevent abuse and is not persisted</td><td data-label="Retention">Screenshots deleted after 30 days; all other fields deleted after 180 days (or earlier upon request to the Privacy Officer)</td></tr>
+                  <tr><td data-label="Data">Pro payment records (order ID, amount, price tier, payment/refund status &amp; timestamps, payment provider transaction ID, receipt URL) and status history</td><td data-label="Purpose">To confirm payment, enable Pro, process refunds/cancellations, and reconcile with the payment processor</td><td data-label="Retention">5 years for payment and supply records and withdrawal/refund logs under applicable e-commerce law</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              <strong>Innerroll never receives or stores payment card numbers or bank account details.</strong> Checkout is handled directly by the payment processor, and Innerroll verifies only payment confirmation, cancellation, and amount.
+            </p>
+            <p>
+              While Google Sign-In may pass your email address or profile photo during authentication, <strong>Innerroll does not store your email address or profile photo.</strong>
+              We never receive passwords; authentication is handled by Google.
+            </p>
+            <p>
+              To monitor service health, we may record <strong>anonymous daily aggregate totals</strong> (such as total accounts, boxes, and active devices per day) in a separate summary table.
+            </p>
+          </div>
+
+          <div class="doc-section">
+            <h2>3. Media Transfer &amp; Connection Metadata</h2>
+            <ul>
+              <li>Photos and videos travel directly between the host's PC/NAS and invited members' devices via <strong>1:1 encrypted peer-to-peer (P2P)</strong> connections, never passing through Operator or relay servers.</li>
+              <li>During peer discovery, our rendezvous server temporarily exchanges public IP addresses and ports between the two devices to establish a direct connection. These addresses are not written to any database.</li>
+              <li>Devices briefly contact Google's public STUN servers to discover their public network address; Google sees only the device's IP address during this lookup.</li>
+              <li>Desktop and Android apps check GitHub's public release metadata (latest version tag and asset names) roughly twice a day to alert you to updates. GitHub sees only your IP address and app name/version—no account, box, or device identifiers are sent. You can disable update checks in app settings, and updates are never installed silently without your action.</li>
+              <li>Host PC apps check the official GitHub releases of <code>yt-dlp</code> roughly once a day to keep the media collector tool working. GitHub sees only the PC's IP address and app name/version; you can disable this in Settings ("Auto-update collector tools").</li>
+              <li>When uploading from mobile, the app sends the photo or video's <strong>capture timestamp</strong> (from your device gallery) alongside the file to your host PC, which also reads embedded EXIF/video creation dates for chronological sorting. These dates stay strictly on the host PC and never reach our servers. Location (GPS) metadata is not separately extracted or sent by the app.</li>
+              <li>Links shared from your phone via the system Share sheet are sent directly to your host PC without passing through our servers. If the host PC is offline, the link waits locally on your phone only and expires after 7 days.</li>
+              <li>When push notifications are enabled, the host PC reports only <strong>counts</strong> of new items (grouped transiently by uploader) to the account server—never titles, filenames, or media. Push payloads contain only the box ID and count; your phone fills in the box name locally.</li>
+              <li>Routine operational logs (access timestamps and errors) may be retained temporarily for troubleshooting and reliability, and are never used for advertising or profiling.</li>
+            </ul>
+          </div>
+
+          <div class="doc-section">
+            <h2>4. No Ads, No Data Sales &amp; Third-Party Disclosure</h2>
+            <p>
+              Innerroll displays no ads and never sells or shares personal data with third parties for advertising or analytics.
+              Exceptions apply only where legally required by valid legal process from law enforcement or regulatory authorities.
+            </p>
+            <p>
+              Innerroll's use and transfer of information received from Google APIs strictly adhere to the
+              <a class="text-link" href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+              including the Limited Use requirements.
+            </p>
+          </div>
+
+          <div class="doc-section">
+            <h2>5. Service Providers &amp; Storage Locations</h2>
+            <ul>
+              <li>The account database is hosted on an Operator-managed server in South Korea with automated daily encrypted backups: local backups are deleted after 30 days, encrypted disaster-recovery copies in Oracle Cloud (Tokyo region) after 90 days, and encrypted operator archive copies after 1 year.</li>
+              <li>The stateless signaling server runs in Oracle Cloud (Tokyo region). It relays connection handshakes only and holds no account database.</li>
+              <li>Sign-in is provided by Google LLC (Google Sign-In).</li>
+              <li>App installers and release metadata are hosted on GitHub Releases (GitHub, Inc.), including the update checks noted in Section 3.</li>
+              <li>Feedback submissions may create a private notification copy (category, message, app version, OS) in a private repository on GitHub, Inc. (United States) so the Operator can respond promptly. Screenshots, device info, and optional reply emails stay on the account server only, remain private to the Operator, and are deleted once resolved.</li>
+              <li>When Pro checkout opens, payment processing will be handled by a payment processor (planned: Toss Payments). Only the order ID, product name, amount, and a hashed account identifier are passed to the processor; payment details are entered directly with the processor. The finalized processor name will be updated here before launch.</li>
+              <li>Optional push notifications use Firebase Cloud Messaging by Google LLC (United States). <strong>International transfer:</strong> Recipient: Google LLC (United States); transferred over the network whenever a push notification is dispatched; data transferred: FCM token, Firebase installation ID, box ID, and new item count; purpose: delivering background mobile notifications; retention: governed by Google's policy after delivery. No transfer occurs unless you enable notifications, and you can turn them off anytime in MY → Notifications.</li>
+              <li>This marketing website uses cookie-free Cloudflare Web Analytics (Cloudflare, Inc.) to measure aggregate visits (page URL, referrer, browser/device category, country) without cookies, persistent identifiers, or cross-site tracking. It is not used inside Innerroll apps or account servers.</li>
+            </ul>
+          </div>
+
+          <div class="doc-section">
+            <h2>6. Access, Correction &amp; Deletion</h2>
+            <ul>
+              <li><strong>Delete your account anytime in-app:</strong> Go to mobile app MY → "Boxes &amp; Account" or the web account page → "Delete Account". Deletion immediately removes boxes you own (including their members, invites, join requests, devices, and Wake-on-LAN metadata), removes you from joined boxes, and deletes your sessions, Pro entitlements, Google unique ID, and display name. Signing in again with Google starts a blank account.</li>
+              <li>Photos and videos deleted from a box move to the host PC's Trash for 30 days (or less if disk space runs low) before permanent removal. Before then, you can restore or permanently erase them from mobile MY → "Trash" or web "Trash".</li>
+              <li>You can turn off push notifications per box in mobile MY → "Notifications", and signing out deletes that device's push token immediately.</li>
+              <li>If an account has Pro payment records required by law, only the statutory transaction record is kept while your Google ID and display name are erased from the account record.</li>
+              <li>Members can leave any box anytime via "Leave Box", and owners can delete boxes via "Delete Box". Removing a member deletes their box membership immediately.</li>
+              <li><strong>Because media originals live only on the host PC/NAS, deleting an account or box does not erase files on the host's drive.</strong> Hosts manage or delete local media folders directly using the folder path shown in desktop Settings.</li>
+              <li>Deleted account data in automated disaster-recovery backups expires automatically when the backup retention window ends (30 days local, 90 days encrypted offsite, up to 1 year encrypted archive). Backups are used solely for disaster recovery and never to restore deleted accounts.</li>
+              <li>If you cannot access the app or want to request access or correction, email the Privacy Officer below. We verify identity and respond without undue delay (and within 10 days).</li>
+              <li>You can revoke Innerroll's Google OAuth access anytime in your Google Account's <a class="text-link" href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">Third-party apps &amp; services</a> settings.</li>
+              <li>To request deletion of comments or metadata stored inside a specific box on a host's PC/NAS, contact that box's host.</li>
+            </ul>
+          </div>
+
+          <div class="doc-section">
+            <h2>7. Children's Privacy</h2>
+            <p>Innerroll is not directed at children under 14 years of age (or the applicable minimum age of digital consent in your jurisdiction), and we do not knowingly collect personal information from children below that age.</p>
+          </div>
+
+          <div class="doc-section">
+            <h2>8. Privacy Officer &amp; Contact</h2>
+            <p>
+              <strong>Privacy Officer</strong>: Innerroll Operator · Email:
+              <a class="text-link" href="mailto:happy518596@gmail.com">happy518596@gmail.com</a><br />
+              Please write to this address for privacy inquiries, access/deletion requests, or complaints. We respond promptly.
+            </p>
+            <p>
+              For general questions without personal data, you may post on our
+              <a class="text-link" href="https://github.com/MoonYoung02/ourbox-releases/issues" target="_blank" rel="noopener noreferrer">Innerroll issue tracker</a>
+              or send a private report via <a class="text-link" href="https://api.innerroll.com/feedback?app=site" target="_blank" rel="noopener">Feedback</a> (visible only to the Operator).
+            </p>
+            <p>
+              If you reside in your own jurisdiction, you may also contact your local data protection authority. <strong>For users in South Korea</strong>, you may contact the following agencies for privacy disputes or consultations:
+            </p>
+            <ul>
+              <li>Personal Information Infringement Report Center (KISA): privacy.kisa.or.kr · 118</li>
+              <li>Personal Information Dispute Mediation Committee: www.kopico.go.kr · 1833-6972</li>
+              <li>Supreme Prosecutors' Office Cyber Investigation Division: www.spo.go.kr · 1301</li>
+              <li>Korean National Police Agency Cyber Bureau: ecrm.police.go.kr · 182</li>
+            </ul>
+          </div>
+
+          <div class="doc-section">
+            <h2>9. Policy Updates</h2>
+            <p>If we update this policy, we will post the revised effective date on this page and provide at least 7 days' advance notice for material changes. This English version is provided alongside our Korean Privacy Policy.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div><strong style="color:var(--ink);">Innerroll</strong> · Privacy Policy</div>
+        <div class="footer-links">
+          <a href="./index.html">Overview</a>
+          <a href="./security.html">Security</a>
+          <a href="./host.html">Host Setup</a>
+          <a href="./guest.html">Guest Guide</a>
+          <a href="./tailscale.html">Firewall / DERP</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="https://api.innerroll.com/feedback?app=site" target="_blank" rel="noopener">Feedback</a>
+          <a href="../privacy.html" lang="ko" hreflang="ko" data-lang-switch="ko">한국어</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../app.js"></script>
+    <!-- Cloudflare Web Analytics (쿠키 없음, T-48/ADR-054) --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c3bc6ff28191472eb519d0e0f289d96b"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>

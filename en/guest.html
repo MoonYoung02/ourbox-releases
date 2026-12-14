@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invited? — Innerroll 1-Minute Guest Guide</title>
+    <meta
+      name="description"
+      content="Got an invite to Innerroll? Install the app, open your invite link, and sign in with Google—no VPN or port forwarding needed. Guests are always free."
+    />
+    <link rel="icon" type="image/svg+xml" href="../icon.svg" />
+    <link rel="apple-touch-icon" href="../icon-512.png" />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="canonical" href="https://innerroll.com/en/guest.html" />
+    <link rel="alternate" hreflang="ko" href="https://innerroll.com/guest.html" />
+    <link rel="alternate" hreflang="en" href="https://innerroll.com/en/guest.html" />
+    <link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/guest.html" />
+    <meta name="theme-color" content="#312e81" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Innerroll" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:title" content="Invited? — Innerroll 1-Minute Guest Guide" />
+    <meta property="og:description" content="Got an invite to Innerroll? Three quick steps to start watching—free forever for invited guests." />
+    <meta property="og:url" content="https://innerroll.com/en/guest.html" />
+    <meta property="og:image" content="https://innerroll.com/og-image-en.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="./index.html">
+          <img src="../icon.svg" alt="Innerroll" />
+          <span>Innerroll</span><span class="stage-badge" title="Beta preview before general release">Beta</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="./index.html">Overview</a>
+          <a href="./security.html">Security</a>
+          <a href="./host.html">Host Setup</a>
+          <a href="./guest.html" class="active">Invited?</a>
+          <a href="../guest.html" class="lang-switch" lang="ko" hreflang="ko" data-lang-switch="ko" aria-label="한국어로 보기">한국어</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="../guest.html" class="lang-switch-mobile" lang="ko" hreflang="ko" data-lang-switch="ko" aria-label="한국어로 보기">한국어</a>
+          <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">Menu</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="./index.html">Overview</a>
+        <a href="./security.html">Security</a>
+        <a href="./host.html">Host Setup</a>
+        <a href="./guest.html" class="active">Invited?</a>
+        <a href="../guest.html" class="lang-switch-item" lang="ko" hreflang="ko" data-lang-switch="ko">한국어</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" style="padding-bottom:44px;">
+        <div class="container-narrow">
+          <div class="sub-label">Takes 1 Minute</div>
+          <h1>Got an invite?<br />Three quick steps to get in</h1>
+          <p class="lead">
+            You don't need to understand NAS boxes, VPNs, or port forwarding.
+            Install the Innerroll app, send a join request via your invite link, and once the host approves you, stream straight from their home server.
+          </p>
+          <ul class="check-list" style="margin-top:20px;">
+            <li>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>No VPN app, no server addresses, no port settings</span>
+            </li>
+            <li>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Forever free for invited family, partners, and friends</span>
+            </li>
+            <li>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>1:1 direct from the host's home PC/NAS—nothing stored on external servers</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="band band-tight">
+        <div class="container-narrow" id="guest-checklist" data-storage-key="ourbox_guest_v4">
+          <div class="progress-wrap">
+            <div class="progress-top">
+              <span id="guest-progress-label">0 / 3 done</span>
+              <span style="font-size:12.5px;font-weight:500;color:var(--subtle);">Check off each step</span>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="guest-progress-fill"></div>
+            </div>
+          </div>
+
+          <div class="step-card" id="app">
+            <div class="step-header">
+              <span class="step-circle">1</span>
+              <h3>Install the Innerroll app on Android</h3>
+            </div>
+            <p style="margin:0 0 14px;font-size:15px;color:var(--muted);">
+              Photos and videos play inside the <strong>Innerroll app</strong>. Download the installer (APK) directly below instead of the Play Store, and allow <strong>"Install unknown apps"</strong> when Android asks.
+              This is a <strong>beta</strong> release prior to general availability.
+            </p>
+            <div class="btn-row">
+              <a class="btn btn-primary btn-sm" href="https://innerroll.com/download/android?lang=en" data-download-guide="dl-guide-android">Download Android App (.apk)</a>
+            </div>
+            <div class="dl-guide" id="dl-guide-android" hidden aria-live="polite">
+              <div class="dl-guide-head">
+                <span class="dl-guide-badge">Download started</span>
+                <span class="dl-guide-file">innerroll-android-arm64.apk</span>
+                <button type="button" class="dl-guide-close" data-close-guide aria-label="Close install guide">&times;</button>
+              </div>
+              <div class="dl-guide-warn">
+                <strong>"Unknown app" prompt is normal</strong> (APK is installed outside the Play Store)
+                <div class="dl-pills" aria-label="Android APK install steps">
+                  <span class="dl-pill">Settings</span>
+                  <span class="dl-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="dl-pill">Allow from this source</span>
+                  <span class="dl-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="dl-pill">Install</span>
+                </div>
+              </div>
+              <ol class="dl-guide-steps">
+                <li>Tap the downloaded <code>.apk</code> file from your notification shade or Files app</li>
+                <li>Open your invite link in <strong>Step 2</strong> to send a join request</li>
+                <li>Open the app and sign in with the same Google account</li>
+              </ol>
+              <div class="dl-guide-foot">
+                <span>Download didn't start? <a href="https://innerroll.com/download/android?lang=en">Try direct link</a></span>
+                <a href="https://github.com/MoonYoung02/ourbox-releases/releases" target="_blank" rel="noopener noreferrer">SHA-256 &amp; all versions</a>
+              </div>
+            </div>
+            <div class="notice">
+              <strong>Using an iPhone?</strong> The iPhone app is still in development—currently Android phones are supported.
+            </div>
+            <label class="check-btn">
+              <input type="checkbox" data-step="g1" />
+              Step 1 complete
+            </label>
+          </div>
+
+          <div class="step-card">
+            <div class="step-header">
+              <span class="step-circle">2</span>
+              <h3>Open the invite link and request to join</h3>
+            </div>
+            <p style="margin:0;font-size:15px;color:var(--muted);">
+              Tap the <strong>invite link</strong> sent by the host, sign in with Google, and tap <strong>Request to Join</strong>. Invite links expire after 7 days.
+            </p>
+            <div class="notice warn">
+              <strong>Opened inside a chat app (WhatsApp, Instagram, Messenger, KakaoTalk)?</strong> Tap the top-right menu and choose <strong>"Open in Chrome"</strong> (or external browser)—Google Sign-In is blocked inside embedded chat browsers.
+            </div>
+            <label class="check-btn">
+              <input type="checkbox" data-step="g2" />
+              Step 2 complete
+            </label>
+          </div>
+
+          <div class="step-card">
+            <div class="step-header">
+              <span class="step-circle">3</span>
+              <h3>Sign in to the app with the same Google account</h3>
+            </div>
+            <p style="margin:0;font-size:15px;color:var(--muted);">
+              Open the Innerroll app and sign in with the <strong>same Google account</strong> from Step 2. Once the host approves your request, the box appears automatically—and from then on, just tap the app icon to watch.
+            </p>
+            <label class="check-btn">
+              <input type="checkbox" data-step="g3" />
+              Step 3 complete
+            </label>
+          </div>
+
+          <!-- Optional DERP / Tailscale Box -->
+          <div class="surface-card" style="margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+            <div style="max-width:460px;">
+              <div style="font-size:13px;font-weight:700;color:var(--subtle);margin-bottom:5px;">Firewalls · Restricted Networks (Optional)</div>
+              <h3 style="font-size:17.5px;">Blocked on office Wi-Fi or cellular 5G?</h3>
+              <p style="margin:6px 0 0;font-size:14px;color:var(--muted);">
+                Only follow this guide if you're on a restrictive network that blocks direct P2P, or if the host sent you a Tailscale share link.
+              </p>
+            </div>
+            <a href="./tailscale.html" class="btn btn-soft btn-sm">Tailscale Guide →</a>
+          </div>
+
+          <!-- Friend PC Extension Box -->
+          <div class="surface-card" style="margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+            <div style="max-width:460px;">
+              <div style="font-size:13px;font-weight:700;color:var(--subtle);margin-bottom:5px;">Want to save clips from your PC too?</div>
+              <h3 style="font-size:17.5px;">Upload from Chrome on your own PC</h3>
+              <p style="margin:6px 0 0;font-size:14px;color:var(--muted);">
+                Install the Innerroll desktop app and pick <strong>Connect to another PC/NAS box</strong> on first run. Sign in with your invited Google account, then click the Chrome extension icon → <strong>Connect with Google</strong> → <strong>Choose a box</strong>. Your PC won't act as a server—it just sends clips straight to the host's box.
+              </p>
+            </div>
+            <a href="./host.html#download" class="btn btn-soft btn-sm">Get Desktop App →</a>
+          </div>
+
+          <!-- Gestures -->
+          <div class="soft-card" style="margin-top:24px;">
+            <h3 style="font-size:17px;margin-bottom:14px;">Quick playback tips on mobile</h3>
+            <div class="grid-3">
+              <div>
+                <div style="font-size:14px;font-weight:700;">Navigate</div>
+                <p style="margin:4px 0 0;font-size:13.5px;color:var(--muted);">Swipe up/down for next video; single-tap empty space to toggle controls</p>
+              </div>
+              <div>
+                <div style="font-size:14px;font-weight:700;">Seek &amp; Speed</div>
+                <p style="margin:4px 0 0;font-size:13.5px;color:var(--muted);">Drag left/right to scrub, long-press for 2x speed, double-tap sides for ±5s</p>
+              </div>
+              <div>
+                <div style="font-size:14px;font-weight:700;">Landscape &amp; Zoom</div>
+                <p style="margin:4px 0 0;font-size:13.5px;color:var(--muted);">Rotate phone for fullscreen landscape, pinch to zoom up to 4x</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-list" style="margin-top:36px;">
+            <details class="faq-item">
+              <summary>Can other members see my favorites or hidden items?</summary>
+              <p>No. Your favorites, hidden items, and personalized feed stay strictly private to your own account.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Do I ever have to pay as an invited guest?</summary>
+              <p>No. Invited family, partners, and friends are always free. Only a host who wants extra boxes or advanced owner tools ever buys a one-time Pro license.</p>
+            </details>
+            <details class="faq-item">
+              <summary>The app says "Offline or sleeping"</summary>
+              <p>
+                The host's home PC or NAS is turned off or asleep—ask the host to wake or power it on. If you know the host PC is awake and it still won't connect on office Wi-Fi or 5G, check the <a href="./tailscale.html" style="color:var(--blue);font-weight:600;">Tailscale fallback guide</a>.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div><strong style="color:var(--ink);">Innerroll</strong> · Guest Guide</div>
+        <div class="footer-links">
+          <a href="./index.html">Overview</a>
+          <a href="./security.html">Security</a>
+          <a href="./host.html">Host Setup</a>
+          <a href="./guest.html">Guest Guide</a>
+          <a href="./tailscale.html">Firewall / DERP</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="https://api.innerroll.com/feedback?app=site" target="_blank" rel="noopener">Feedback</a>
+          <a href="../guest.html" lang="ko" hreflang="ko" data-lang-switch="ko">한국어</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../app.js"></script>
+    <!-- Cloudflare Web Analytics (쿠키 없음, T-48/ADR-054) --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c3bc6ff28191472eb519d0e0f289d96b"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>

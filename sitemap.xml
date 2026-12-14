@@ -1,9 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://innerroll.com/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://innerroll.com/host.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://innerroll.com/guest.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://innerroll.com/security.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://innerroll.com/privacy.html</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://innerroll.com/tailscale.html</loc><lastmod>2026-12-10</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://innerroll.com/</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://innerroll.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://innerroll.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/" />
+  </url>
+  <url>
+    <loc>https://innerroll.com/en/</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://innerroll.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://innerroll.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/" />
+  </url>
+  <url>
+    <loc>https://innerroll.com/host.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://innerroll.com/host.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://innerroll.com/en/host.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/host.html" />
+  </url>
+  <url>
+    <loc>https://innerroll.com/en/host.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://innerroll.com/host.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://innerroll.com/en/host.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/host.html" />
+  </url>
+  <url>
+    <loc>https://innerroll.com/guest.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://innerroll.com/guest.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://innerroll.com/en/guest.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/guest.html" />
+  </url>
+  <url>
+    <loc>https://innerroll.com/en/guest.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://innerroll.com/guest.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://innerroll.com/en/guest.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/guest.html" />
+  </url>
+  <url>
+    <loc>https://innerroll.com/security.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://innerroll.com/security.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://innerroll.com/en/security.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/security.html" />
+  </url>
+  <url>
+    <loc>https://innerroll.com/en/security.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://innerroll.com/security.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://innerroll.com/en/security.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/security.html" />
+  </url>
+  <url>
+    <loc>https://innerroll.com/privacy.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://innerroll.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://innerroll.com/en/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/privacy.html" />
+  </url>
+  <url>
+    <loc>https://innerroll.com/en/privacy.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://innerroll.com/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://innerroll.com/en/privacy.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/privacy.html" />
+  </url>
+  <url>
+    <loc>https://innerroll.com/tailscale.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://innerroll.com/tailscale.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://innerroll.com/en/tailscale.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/tailscale.html" />
+  </url>
+  <url>
+    <loc>https://innerroll.com/en/tailscale.html</loc><lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://innerroll.com/tailscale.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://innerroll.com/en/tailscale.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/tailscale.html" />
+  </url>
 </urlset>

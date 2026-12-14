@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Host Setup (PC · Mac · NAS) — Innerroll</title>
+    <meta
+      name="description"
+      content="Turn a spare Windows PC, laptop, Mac mini, or mini PC into a private home media server, link existing folders without copying, and invite family and friends."
+    />
+    <link rel="icon" type="image/svg+xml" href="../icon.svg" />
+    <link rel="apple-touch-icon" href="../icon-512.png" />
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="canonical" href="https://innerroll.com/en/host.html" />
+    <link rel="alternate" hreflang="ko" href="https://innerroll.com/host.html" />
+    <link rel="alternate" hreflang="en" href="https://innerroll.com/en/host.html" />
+    <link rel="alternate" hreflang="x-default" href="https://innerroll.com/en/host.html" />
+    <meta name="theme-color" content="#312e81" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Innerroll" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="ko_KR" />
+    <meta property="og:title" content="Host Setup (PC · Mac · NAS) — Innerroll" />
+    <meta property="og:description" content="Turn a spare Windows PC, Mac mini, or mini PC into a private home media server—zero copying, no port forwarding." />
+    <meta property="og:url" content="https://innerroll.com/en/host.html" />
+    <meta property="og:image" content="https://innerroll.com/og-image-en.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a class="brand" href="./index.html">
+          <img src="../icon.svg" alt="Innerroll" />
+          <span>Innerroll</span><span class="stage-badge" title="Beta preview before general release">Beta</span>
+        </a>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="./index.html">Overview</a>
+          <a href="./security.html">Security</a>
+          <a href="./host.html" class="active">Host Setup</a>
+          <a href="./guest.html" class="nav-cta">Invited?</a>
+          <a href="../host.html" class="lang-switch" lang="ko" hreflang="ko" data-lang-switch="ko" aria-label="한국어로 보기">한국어</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="../host.html" class="lang-switch-mobile" lang="ko" hreflang="ko" data-lang-switch="ko" aria-label="한국어로 보기">한국어</a>
+          <button id="nav-toggle" class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">Menu</button>
+        </div>
+      </div>
+      <div id="mobile-menu" class="mobile-menu">
+        <a href="./index.html">Overview</a>
+        <a href="./security.html">Security</a>
+        <a href="./host.html" class="active">Host Setup</a>
+        <a href="./guest.html">Invited?</a>
+        <a href="../host.html" class="lang-switch-item" lang="ko" hreflang="ko" data-lang-switch="ko">한국어</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" style="padding-bottom:56px;">
+        <div class="container">
+          <div style="max-width:680px;">
+            <div class="sub-label">Host Guide</div>
+            <h1>Turn a spare PC or Mac into<br />your private media server</h1>
+            <p class="lead">
+              No port forwarding, no domain setup, and no Linux terminal required.
+              Set it up once—it starts quietly on login, and invited guests stream directly on their phones without a VPN.
+            </p>
+          </div>
+          <div class="soft-card" id="download" style="padding:22px;margin-top:28px;max-width:720px;">
+            <h3 style="font-size:17px;">Download the desktop app</h3>
+            <p style="margin:8px 0 16px;font-size:14.5px;color:var(--muted);">
+              The Windows installer needs no admin privileges and can launch quietly to the system tray on sign-in.
+              It's one unified app: on first launch, choose between <strong>Host a box on this PC</strong> or <strong>Connect to another PC/NAS box</strong>.
+            </p>
+            <!-- macOS remains locked (is-soon) until T-U3 verification, matching site/host.html -->
+            <div class="btn-row">
+              <a class="btn btn-primary btn-sm" href="https://innerroll.com/download/windows?lang=en" data-download-guide="dl-guide-win">Download for Windows (.exe)</a>
+              <a class="btn btn-soft btn-sm is-soon" aria-disabled="true" data-release-href="https://innerroll.com/download/mac?lang=en">macOS Apple Silicon (.dmg) · Coming soon</a>
+            </div>
+            <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-2);">Windows app is available now (Beta). macOS app is in final testing. <a href="https://github.com/MoonYoung02/ourbox-releases/releases" style="color:var(--blue);font-weight:600;">See all releases →</a></p>
+            <p style="margin:12px 0 0;font-size:13px;color:var(--muted);">
+              Windows 10/11 64-bit · macOS 12+ (Apple Silicon, bundled FFmpeg &amp; yt-dlp). Synology &amp; Linux NAS Docker images are coming soon. Before code signing is added, click <strong>More info → Run anyway</strong> on Windows SmartScreen, or <strong>Control-click → Open</strong> on macOS Gatekeeper (on macOS Sequoia+: <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>).
+            </p>
+            <div class="dl-guide" id="dl-guide-win" hidden aria-live="polite">
+              <div class="dl-guide-head">
+                <span class="dl-guide-badge">Download started</span>
+                <span class="dl-guide-file">innerroll-setup-win64.exe</span>
+                <button type="button" class="dl-guide-close" data-close-guide aria-label="Close install guide">&times;</button>
+              </div>
+              <div class="dl-guide-warn">
+                <strong>"Windows protected your PC" is expected</strong> (the beta installer isn't code-signed yet)
+                <div class="dl-pills" aria-label="SmartScreen bypass steps">
+                  <span class="dl-pill">More info</span>
+                  <span class="dl-arrow" aria-hidden="true">&rarr;</span>
+                  <span class="dl-pill">Run anyway</span>
+                </div>
+                <p class="dl-warn-note">This standard Windows prompt only appears once on the host PC—invited guests use the phone app or web and never see it. You can verify the download against the <strong>SHA-256</strong> hashes below.</p>
+              </div>
+              <ol class="dl-guide-steps">
+                <li>On first launch, choose <strong>Host a box on this PC</strong> (or <strong>Connect to another PC/NAS box</strong> on a secondary laptop)</li>
+                <li>Sign in with your Google account to register your box</li>
+                <li>Link your existing photo &amp; video folders—no copying needed</li>
+              </ol>
+              <div class="dl-guide-foot">
+                <span>Download didn't start? <a href="https://innerroll.com/download/windows?lang=en">Try direct link</a></span>
+                <a href="https://github.com/MoonYoung02/ourbox-releases/releases" target="_blank" rel="noopener noreferrer">SHA-256 &amp; all versions</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band-tight">
+        <div class="container docs-layout">
+          <aside class="docs-toc" aria-label="Table of contents">
+            <div class="docs-toc-label">Contents</div>
+            <a href="#devices">0. Choose your host</a>
+            <a href="#s1">1. Auto-start &amp; wake</a>
+            <a href="#s2">2. Link existing folders</a>
+            <a href="#s3">3. Invite &amp; revoke</a>
+            <a href="#s4">4. Extension &amp; backup</a>
+            <a href="#s4b">Collect from another laptop</a>
+            <a href="#s5">Firewall / DERP guide</a>
+          </aside>
+
+          <div>
+            <div class="doc-section" id="devices">
+              <div class="step-header">
+                <span class="step-circle">0</span>
+                <h2 style="font-size:24px;">Choose a device to host your box</h2>
+              </div>
+              <p style="font-size:15.5px;color:var(--muted);margin:0 0 14px;">
+                Any machine you leave on (or wake remotely) works great. The Rust engine uses roughly 20–50MB of RAM at idle, so even an older laptop handles it smoothly.
+              </p>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Device</th>
+                      <th>How to install</th>
+                      <th>Best for</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Spare Windows PC · old laptop</td>
+                      <td>Windows installer (.exe)</td>
+                      <td>Libraries stored on internal or USB/DAS drives</td>
+                    </tr>
+                    <tr>
+                      <td>Mac mini</td>
+                      <td>macOS app (.dmg)</td>
+                      <td>Quiet, low-power always-on home hosting</td>
+                    </tr>
+                    <tr>
+                      <td>N100 / Mini PC</td>
+                      <td>Windows installer (.exe)</td>
+                      <td>Dedicated 24/7 family media server</td>
+                    </tr>
+                    <tr>
+                      <td>Synology · Linux NAS</td>
+                      <td>Docker image (coming soon)</td>
+                      <td>Mounting existing NAS shares read-only (<code>:ro</code>)</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="notice">
+                <strong>No router port forwarding required.</strong> Clients connect over encrypted 1:1 P2P without opening ports 80/443 or buying a domain, using automatic UPnP when available.
+              </div>
+            </div>
+
+            <div class="doc-section" id="s1">
+              <div class="step-header">
+                <span class="step-circle">1</span>
+                <h2 style="font-size:24px;">Auto-start and stay available</h2>
+              </div>
+              <p style="font-size:15.5px;color:var(--muted);margin:0 0 14px;">
+                Control auto-launch and hosting with simple switches inside the app—no scripts or administrator privileges needed.
+              </p>
+              <ul class="plain-list">
+                <li><strong>Right-click tray icon → Settings…</strong> (on macOS, <strong>menu bar icon → Settings…</strong> or the <strong>gear icon</strong> in the app header)</li>
+                <li>Enable <strong>Launch Innerroll at login</strong> and <strong>Start hosting automatically</strong> so your box comes online quietly after a reboot</li>
+                <li>Need a temporary break? Click <strong>Pause hosting</strong> in the same panel—guests immediately see your box as offline</li>
+              </ul>
+              <div class="notice warn">
+                <strong>Enable "Prevent PC sleep" too.</strong> Keeping sleep prevention on lets guests connect even when your monitor turns off. If your PC enters sleep, guests immediately see "Offline or sleeping" and reconnect automatically once it wakes.
+              </div>
+
+              <h3 id="wake" style="font-size:18px;margin-top:22px;">Wake a sleeping PC remotely (Windows, host owner only)</h3>
+              <p style="font-size:15.5px;color:var(--muted);margin:0 0 10px;">
+                To save power, you can let your PC sleep and wake it remotely with a single tap of <strong>Wake PC</strong> in the mobile app.
+              </p>
+              <ul class="plain-list">
+                <li>Connect your PC to the router via <strong>Ethernet cable</strong> (Wake-on-LAN over Wi-Fi varies by hardware)</li>
+                <li>Turn on <strong>Wake PC remotely</strong> in Settings and resolve any red checks; <strong>Allow Wake-on-LAN</strong> prompts for admin approval only when clicked</li>
+                <li>Run <strong>Test connection</strong> to verify reachability from outside. If UPnP is off on your router, enable UPnP or forward UDP port <code>47009</code> to this PC</li>
+                <li>Put the PC to <strong>Sleep instead of Shut down</strong>, and keep <strong>Prevent PC sleep</strong> turned off</li>
+                <li>Tap <strong>Wake PC</strong> in the mobile app or account page—your box typically comes back online in 10–40 seconds</li>
+              </ul>
+              <details style="margin-top:12px;">
+                <summary><strong>Can I wake a PC that is completely shut down?</strong></summary>
+                <p style="font-size:15px;color:var(--muted);">
+                  Not directly from the Innerroll button. Windows often disables network wake in deep shutdown and stops at the sign-in screen before user apps start. If you need full power-on from off:
+                </p>
+                <ul class="plain-list">
+                  <li><strong>Router Wake-on-LAN (WOL)</strong>: Use your router app's remote wake feature (enable Wake on LAN in BIOS, disable ErP deep power saving, and turn off Windows <strong>Fast Startup</strong>)</li>
+                  <li><strong>Smart plug + BIOS "Power on after AC loss"</strong>: Cycling the plug boots the PC (avoid toggling it off while Windows is running)</li>
+                  <li><strong>Intel vPro (AMT)</strong>: Supported business PCs allow out-of-band power control</li>
+                  <li>For hosting to start unattended after a cold boot, Windows auto-login is required—weigh the physical security trade-off carefully</li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="doc-section" id="s2">
+              <div class="step-header">
+                <span class="step-circle">2</span>
+                <h2 style="font-size:24px;">Link existing folders without copying</h2>
+              </div>
+              <p style="font-size:15.5px;color:var(--muted);margin:0 0 14px;">
+                In the host admin view (<code>/admin</code> → <strong>Library Folders</strong>), click <strong>Select Folder</strong> to connect local drives, external USB drives, or mounted NAS shares right where they live.
+              </p>
+              <ul class="plain-list">
+                <li>Each linked folder automatically becomes an <strong>Album</strong> with the same name</li>
+                <li>Documents, ZIPs, and unrelated files in those folders are ignored—only photos and videos are indexed</li>
+                <li>Exclude any subfolder in one click</li>
+                <li>Deleting an item in Innerroll never touches or deletes your original file; read-only (<code>:ro</code>) mounts work identically</li>
+                <li>If you rename or move a file in Explorer, Innerroll re-matches it and preserves its comments and tags</li>
+              </ul>
+            </div>
+
+            <div class="doc-section" id="s3">
+              <div class="step-header">
+                <span class="step-circle">3</span>
+                <h2 style="font-size:24px;">Connect Google, approve invites, revoke anytime</h2>
+              </div>
+              <ul class="plain-list" style="margin-top:8px;">
+                <li><strong>One-click registration:</strong> Click <strong>Sign in with Google</strong> from the tray menu to bind this PC to your box</li>
+                <li><strong>Share &amp; approve invites:</strong> Generate an invite link, send it over WhatsApp, iMessage, or any chat, and approve join requests straight from your phone's MY tab or desktop panel</li>
+                <li><strong>Include the guest guide:</strong> Send first-time guests the <a href="./guest.html" style="color:var(--blue);font-weight:600;">Invited? 1-minute guide</a> so they can get set up effortlessly</li>
+                <li><strong>Instant revocation:</strong> Click <strong>Remove</strong> on any member to revoke access and terminate active P2P streams right away</li>
+              </ul>
+              <div class="notice">
+                Free includes <strong>1 box · up to 5 members</strong>. Need separate boxes for parents, friends, or private archives, plus view-only roles and group invites? Upgrade anytime with a <a href="./index.html#pricing" style="text-decoration:underline;font-weight:700;">Pro lifetime license</a> (one-time payment, no subscription) for up to 5 boxes and 20 members per box.
+              </div>
+            </div>
+
+            <div class="doc-section" id="s4">
+              <div class="step-header">
+                <span class="step-circle">4</span>
+                <h2 style="font-size:24px;">Save clips from the web &amp; back up in minutes</h2>
+              </div>
+              <div class="grid-2" style="margin-top:16px;">
+                <div class="soft-card" style="padding:22px;">
+                  <h3 style="font-size:17px;">Chrome collector extension</h3>
+                  <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
+                    Install the extension from <code>/extension</code> on your Innerroll host, click <strong>Connect with Google</strong> → <strong>Choose a box</strong>, and save web photos or videos with a single shortcut. The extension hands off downloads to the Innerroll app running on your PC.
+                  </p>
+                </div>
+                <div class="soft-card" style="padding:22px;">
+                  <h3 style="font-size:17px;">Upgrades, backups &amp; PC migration</h3>
+                  <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
+                    Updating the app keeps your data folder intact (<code>%LOCALAPPDATA%\Innerroll\data</code> on Windows, <code>~/Library/Application Support/Innerroll/data</code> on macOS). Moving to a new mini PC takes one folder copy.
+                    In <strong>Storage &amp; Backups</strong>, pick an external drive for automatic daily backups of uploads, comments, and tags, monitor low-disk warnings (&lt; 10GB), or move uploaded originals off a small C: drive.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="doc-section" id="s4b">
+              <div class="notice">
+                <strong>Hosting on a Mac mini or NAS, but browsing Chrome on a laptop?</strong>
+                Install the same desktop app on your laptop, pick <strong>Connect to another PC/NAS box</strong> on first run, and sign in with the same Google account.
+                Your laptop acts strictly as a secure bridge—no server runs on it, and extra devices under your own account don't consume member seats (Free: 3 devices/account · Pro: 10 devices/account).
+              </div>
+            </div>
+
+            <div class="doc-section" id="s5">
+              <div class="surface-card" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;">
+                <div style="max-width:480px;">
+                  <div style="font-size:13px;font-weight:700;color:var(--subtle);margin-bottom:6px;">Optional · When direct P2P is blocked</div>
+                  <h3 style="font-size:18px;">Connecting from a strict corporate firewall or carrier?</h3>
+                  <p style="margin:6px 0 0;font-size:14.5px;color:var(--muted);">
+                    Use free Tailscale only on restricted networks where direct 1:1 P2P cannot punch through.
+                  </p>
+                </div>
+                <a href="./tailscale.html" class="btn btn-soft btn-sm">Tailscale Guide →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div><strong style="color:var(--ink);">Innerroll</strong> · Host Setup Guide</div>
+        <div class="footer-links">
+          <a href="./index.html">Overview</a>
+          <a href="./security.html">Security</a>
+          <a href="./host.html">Host Setup</a>
+          <a href="./guest.html">Guest Guide</a>
+          <a href="./tailscale.html">Firewall / DERP</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="https://api.innerroll.com/feedback?app=site" target="_blank" rel="noopener">Feedback</a>
+          <a href="../host.html" lang="ko" hreflang="ko" data-lang-switch="ko">한국어</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="../app.js"></script>
+    <!-- Cloudflare Web Analytics (쿠키 없음, T-48/ADR-054) --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "c3bc6ff28191472eb519d0e0f289d96b"}'></script><!-- End Cloudflare Web Analytics -->
+  </body>
+</html>
