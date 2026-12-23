@@ -64,7 +64,7 @@
           <p class="lead">
             Innerroll never uploads your photos or videos to operator servers. Because your media stays at home, the personal data we process is strictly limited to what is required for sign-in and peer-to-peer box connections.
           </p>
-          <p style="margin:14px 0 0;font-size:14px;color:var(--subtle);">Effective Date: December 12, 2026</p>
+          <p style="margin:14px 0 0;font-size:14px;color:var(--subtle);">Effective Date: December 23, 2026</p>
         </div>
       </section>
 
@@ -76,8 +76,9 @@
               This policy applies to personal information processed by the operator of Innerroll ("Operator") across the Innerroll account and rendezvous servers and Innerroll apps (Android app, Windows and macOS desktop apps, and Chrome extension).
             </p>
             <p>
-              <strong>Photos, videos, comments, and favorites inside a box are stored exclusively on the host's own PC or NAS—never on Operator servers.</strong>
+              <strong>Photos, videos, comments, hearts, and favorites inside a box are stored exclusively on the host's own PC or NAS—never on Operator servers.</strong>
               The Operator does not receive, view, or store your media content. Data inside a box is managed by that box's host.
+              Members of the same box can see the hearts (♥) you send and your name; tapping again removes your heart. Favorites (☆) are not shown to other members.
             </p>
           </div>
 
@@ -120,7 +121,7 @@
               <li>Photos and videos travel directly between the host's PC/NAS and invited members' devices via <strong>1:1 encrypted peer-to-peer (P2P)</strong> connections, never passing through Operator or relay servers.</li>
               <li>During peer discovery, our rendezvous server temporarily exchanges public IP addresses and ports between the two devices to establish a direct connection. These addresses are not written to any database.</li>
               <li>Devices briefly contact Google's public STUN servers to discover their public network address; Google sees only the device's IP address during this lookup.</li>
-              <li>Desktop and Android apps check GitHub's public release metadata (latest version tag and asset names) roughly twice a day to alert you to updates. GitHub sees only your IP address and app name/version—no account, box, or device identifiers are sent. You can disable update checks in app settings, and updates are never installed silently without your action.</li>
+              <li>Desktop and Android apps check GitHub's public release metadata (latest version tag, asset names, and checksums) on launch and periodically to alert you to updates. GitHub sees only your IP address and app name/version—no account, box, or device identifiers are sent. Updates are only downloaded and verified (SHA-256) when you click Update, and you can disable automatic update checks in app settings.</li>
               <li>Host PC apps check the official GitHub releases of <code>yt-dlp</code> roughly once a day to keep the media collector tool working. GitHub sees only the PC's IP address and app name/version; you can disable this in Settings ("Auto-update collector tools").</li>
               <li>When uploading from mobile, the app sends the photo or video's <strong>capture timestamp</strong> (from your device gallery) alongside the file to your host PC, which also reads embedded EXIF/video creation dates for chronological sorting. These dates stay strictly on the host PC and never reach our servers. Location (GPS) metadata is not separately extracted or sent by the app.</li>
               <li>Links shared from your phone via the system Share sheet are sent directly to your host PC without passing through our servers. If the host PC is offline, the link waits locally on your phone only and expires after 7 days.</li>
