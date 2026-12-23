@@ -88,7 +88,7 @@
             </div>
             <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-2);">Windows 앱은 지금 받을 수 있어요 (베타 버전). macOS 앱은 마무리 점검 중이에요. <a href="https://github.com/MoonYoung02/ourbox-releases/releases" style="color:var(--blue);font-weight:600;">모든 버전 보기 →</a></p>
             <p style="margin:12px 0 0;font-size:13px;color:var(--muted);">
-              Windows 10/11 64비트 · macOS 12+ (Apple Silicon, FFmpeg·yt-dlp 번들 내장). Synology·Linux NAS용 Docker 이미지는 준비 중이에요. 첫 실행 시 Windows "PC 보호" 창이 뜨면 <strong>추가 정보 → 실행</strong>을, macOS Gatekeeper 경고가 뜨면 <strong>Control-클릭(우클릭) → 열기</strong>(Sequoia 이상은 <strong>시스템 설정 → 개인정보 보호 및 보안 → 확인 없이 열기</strong>)를 눌러 주세요(코드 서명 전이라 나타나요).
+              Windows 10/11 64비트 · macOS 12+ (Apple Silicon, 필요한 영상 도구 내장). Synology·Linux NAS용 Docker 이미지는 준비 중이에요. 첫 실행 시 Windows "PC 보호" 창이 뜨면 <strong>추가 정보 → 실행</strong>을, macOS Gatekeeper 경고가 뜨면 <strong>Control-클릭(우클릭) → 열기</strong>(Sequoia 이상은 <strong>시스템 설정 → 개인정보 보호 및 보안 → 확인 없이 열기</strong>)를 눌러 주세요(코드 서명 전이라 나타나요).
             </p>
             <div class="dl-guide" id="dl-guide-win" hidden aria-live="polite">
               <div class="dl-guide-head">
@@ -106,7 +106,7 @@
                 <p class="dl-warn-note">처음 보는 프로그램에 Windows가 띄우는 일반 안내예요. 이 창은 설치하는 주인장 PC에서만 한 번 보이고, 초대받은 멤버는 휴대폰 앱이나 웹으로 들어와서 볼 일이 없어요. 받은 파일이 맞는지 확인하고 싶다면 아래 <strong>SHA-256</strong>과 비교해 보세요.</p>
               </div>
               <ol class="dl-guide-steps">
-                <li>첫 실행에서 <strong>이 PC를 상자 서버로 쓰기</strong> 선택 (다른 노트북 수집용이면 <strong>다른 PC·NAS의 상자에 연결</strong>)</li>
+                <li>첫 실행에서 <strong>이 PC를 상자 서버로 쓰기</strong> 선택</li>
                 <li>Google 계정으로 로그인해 내 상자 등록</li>
                 <li>기존 사진·영상 폴더를 복사 없이 연결하면 완료</li>
               </ol>
@@ -127,8 +127,7 @@
             <a href="#s1">1. 부팅 시 자동 실행</a>
             <a href="#s2">2. 기존 폴더 연결</a>
             <a href="#s3">3. 지인 초대 · 차단</a>
-            <a href="#s4">4. 크롬 확장 · 이전</a>
-            <a href="#s4b">다른 노트북에서 수집하기</a>
+            <a href="#s4">4. 업그레이드 · 이전</a>
             <a href="#s5">방화벽/DERP 안내</a>
           </aside>
 
@@ -257,15 +256,9 @@
             <div class="doc-section" id="s4">
               <div class="step-header">
                 <span class="step-circle">4</span>
-                <h2 style="font-size:24px;">웹에서 영상 모으기 &amp; 지인 PC 확장 연결</h2>
+                <h2 style="font-size:24px;">업그레이드 · 백업 · PC 이전</h2>
               </div>
-              <div class="grid-2" style="margin-top:16px;">
-                <div class="soft-card" style="padding:22px;">
-                  <h3 style="font-size:17px;">크롬 확장으로 원클릭 수집</h3>
-                  <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
-                    Innerroll의 <code>/extension</code>에서 확장 파일을 내려받아 설치한 뒤 확장 아이콘의 안내대로 <strong>Google로 연결</strong> → <strong>상자 고르기</strong>만 하면 웹에서 본 사진·영상을 단축키 한 번에 모을 수 있어요. 크롬 확장은 같은 PC에 설치된 Innerroll 앱을 통해 상자로 저장해요.
-                  </p>
-                </div>
+              <div style="margin-top:16px;">
                 <div class="soft-card" style="padding:22px;">
                   <h3 style="font-size:17px;">업그레이드 · 다른 PC로 10분 이전</h3>
                   <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
@@ -273,14 +266,6 @@
                     가족이 올린 사진·영상과 댓글·태그 기록은 이 PC에만 있으니, 앱 설정의 <strong>저장 공간 · 백업</strong>에서 외장하드를 골라 두면 매일 자동으로 백업돼요. 남은 공간이 10GB 아래로 내려가면 트레이로 알려 드려요. C드라이브가 작다면 같은 곳에서 올라온 사진·영상을 다른 드라이브로 옮겨 저장할 수도 있어요.
                   </p>
                 </div>
-              </div>
-            </div>
-
-            <div class="doc-section" id="s4b">
-              <div class="notice">
-                <strong>서버는 Mac mini·NAS이고 크롬은 다른 노트북에서 쓰나요?</strong>
-                그 노트북에도 같은 데스크톱 앱을 설치하고 첫 실행에서 <strong>다른 PC·NAS의 상자에 연결</strong>을 고른 뒤 같은 Google 계정으로 로그인하세요.
-                노트북은 서버를 띄우지 않고 통로 역할만 해서, 밖에서도 크롬 확장으로 집 상자에 바로 저장돼요. 내 노트북을 추가로 연결해도 상자 인원(좌석)은 늘지 않아요(계정당 접속 기기 Free 3대 · Pro 10대).
               </div>
             </div>
 

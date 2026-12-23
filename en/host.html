@@ -80,7 +80,7 @@
             </div>
             <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-2);">Windows app is available now (Beta). macOS app is in final testing. <a href="https://github.com/MoonYoung02/ourbox-releases/releases" style="color:var(--blue);font-weight:600;">See all releases →</a></p>
             <p style="margin:12px 0 0;font-size:13px;color:var(--muted);">
-              Windows 10/11 64-bit · macOS 12+ (Apple Silicon, bundled FFmpeg &amp; yt-dlp). Synology &amp; Linux NAS Docker images are coming soon. Before code signing is added, click <strong>More info → Run anyway</strong> on Windows SmartScreen, or <strong>Control-click → Open</strong> on macOS Gatekeeper (on macOS Sequoia+: <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>).
+              Windows 10/11 64-bit · macOS 12+ (Apple Silicon, video tools included). Synology &amp; Linux NAS Docker images are coming soon. Before code signing is added, click <strong>More info → Run anyway</strong> on Windows SmartScreen, or <strong>Control-click → Open</strong> on macOS Gatekeeper (on macOS Sequoia+: <strong>System Settings → Privacy &amp; Security → Open Anyway</strong>).
             </p>
             <div class="dl-guide" id="dl-guide-win" hidden aria-live="polite">
               <div class="dl-guide-head">
@@ -98,7 +98,7 @@
                 <p class="dl-warn-note">This standard Windows prompt only appears once on the host PC—invited guests use the phone app or web and never see it. You can verify the download against the <strong>SHA-256</strong> hashes below.</p>
               </div>
               <ol class="dl-guide-steps">
-                <li>On first launch, choose <strong>Host a box on this PC</strong> (or <strong>Connect to another PC/NAS box</strong> on a secondary laptop)</li>
+                <li>On first launch, choose <strong>Host a box on this PC</strong></li>
                 <li>Sign in with your Google account to register your box</li>
                 <li>Link your existing photo &amp; video folders—no copying needed</li>
               </ol>
@@ -119,8 +119,7 @@
             <a href="#s1">1. Auto-start &amp; wake</a>
             <a href="#s2">2. Link existing folders</a>
             <a href="#s3">3. Invite &amp; revoke</a>
-            <a href="#s4">4. Extension &amp; backup</a>
-            <a href="#s4b">Collect from another laptop</a>
+            <a href="#s4">4. Upgrades &amp; migration</a>
             <a href="#s5">Firewall / DERP guide</a>
           </aside>
 
@@ -249,15 +248,9 @@
             <div class="doc-section" id="s4">
               <div class="step-header">
                 <span class="step-circle">4</span>
-                <h2 style="font-size:24px;">Save clips from the web &amp; back up in minutes</h2>
+                <h2 style="font-size:24px;">Upgrades, backups &amp; moving to a new PC</h2>
               </div>
-              <div class="grid-2" style="margin-top:16px;">
-                <div class="soft-card" style="padding:22px;">
-                  <h3 style="font-size:17px;">Chrome collector extension</h3>
-                  <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
-                    Install the extension from <code>/extension</code> on your Innerroll host, click <strong>Connect with Google</strong> → <strong>Choose a box</strong>, and save web photos or videos with a single shortcut. The extension hands off downloads to the Innerroll app running on your PC.
-                  </p>
-                </div>
+              <div style="margin-top:16px;">
                 <div class="soft-card" style="padding:22px;">
                   <h3 style="font-size:17px;">Upgrades, backups &amp; PC migration</h3>
                   <p style="margin:8px 0 0;font-size:14.5px;color:var(--muted);">
@@ -265,14 +258,6 @@
                     In <strong>Storage &amp; Backups</strong>, pick an external drive for automatic daily backups of uploads, comments, and tags, monitor low-disk warnings (&lt; 10GB), or move uploaded originals off a small C: drive.
                   </p>
                 </div>
-              </div>
-            </div>
-
-            <div class="doc-section" id="s4b">
-              <div class="notice">
-                <strong>Hosting on a Mac mini or NAS, but browsing Chrome on a laptop?</strong>
-                Install the same desktop app on your laptop, pick <strong>Connect to another PC/NAS box</strong> on first run, and sign in with the same Google account.
-                Your laptop acts strictly as a secure bridge—no server runs on it, and extra devices under your own account don't consume member seats (Free: 3 devices/account · Pro: 10 devices/account).
               </div>
             </div>
 
